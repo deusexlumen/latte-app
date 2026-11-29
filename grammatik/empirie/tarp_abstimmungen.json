@@ -1,0 +1,3478 @@
+{
+"rc674": {
+"Abercrombie|HI": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Ackerman|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Aderholt|AL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Akin|MO": {
+"party": "Republican",
+"vote": "nein"
+},
+"Alexander|LA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Allen|ME": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Altmire|PA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Andrews|NJ": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Arcuri|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Baca|CA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Bachmann|MN": {
+"party": "Republican",
+"vote": "nein"
+},
+"Bachus|AL": {
+"party": "Republican",
+"vote": "ja"
+},
+"Baird|WA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Baldwin|WI": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Barrett (SC)|SC": {
+"party": "Republican",
+"vote": "nein"
+},
+"Barrow|GA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Bartlett (MD)|MD": {
+"party": "Republican",
+"vote": "nein"
+},
+"Barton (TX)|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Bean|IL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Becerra|CA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Berkley|NV": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Berman|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Berry|AR": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Biggert|IL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Bilbray|CA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Bilirakis|FL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Bishop (GA)|GA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Bishop (NY)|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Bishop (UT)|UT": {
+"party": "Republican",
+"vote": "nein"
+},
+"Blackburn|TN": {
+"party": "Republican",
+"vote": "nein"
+},
+"Blumenauer|OR": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Blunt|MO": {
+"party": "Republican",
+"vote": "ja"
+},
+"Boehner|OH": {
+"party": "Republican",
+"vote": "ja"
+},
+"Bonner|AL": {
+"party": "Republican",
+"vote": "ja"
+},
+"Bono Mack|CA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Boozman|AR": {
+"party": "Republican",
+"vote": "ja"
+},
+"Boren|OK": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Boswell|IA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Boucher|VA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Boustany|LA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Boyd (FL)|FL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Boyda (KS)|KS": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Brady (PA)|PA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Brady (TX)|TX": {
+"party": "Republican",
+"vote": "ja"
+},
+"Braley (IA)|IA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Broun (GA)|GA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Brown (SC)|SC": {
+"party": "Republican",
+"vote": "ja"
+},
+"Brown, Corrine|FL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Brown-Waite, Ginny|FL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Buchanan|FL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Burgess|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Burton (IN)|IN": {
+"party": "Republican",
+"vote": "nein"
+},
+"Butterfield|NC": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Buyer|IN": {
+"party": "Republican",
+"vote": "nein"
+},
+"Calvert|CA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Camp (MI)|MI": {
+"party": "Republican",
+"vote": "ja"
+},
+"Campbell (CA)|CA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Cannon|UT": {
+"party": "Republican",
+"vote": "ja"
+},
+"Cantor|VA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Capito|WV": {
+"party": "Republican",
+"vote": "nein"
+},
+"Capps|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Capuano|MA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Cardoza|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Carnahan|MO": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Carney|PA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Carson|IN": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Carter|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Castle|DE": {
+"party": "Republican",
+"vote": "ja"
+},
+"Castor|FL": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Cazayoux|LA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Chabot|OH": {
+"party": "Republican",
+"vote": "nein"
+},
+"Chandler|KY": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Childers|MS": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Clarke|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Clay|MO": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Cleaver|MO": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Clyburn|SC": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Coble|NC": {
+"party": "Republican",
+"vote": "nein"
+},
+"Cohen|TN": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Cole (OK)|OK": {
+"party": "Republican",
+"vote": "ja"
+},
+"Conaway|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Conyers|MI": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Cooper|TN": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Costa|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Costello|IL": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Courtney|CT": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Cramer|AL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Crenshaw|FL": {
+"party": "Republican",
+"vote": "ja"
+},
+"Crowley|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Cubin|WY": {
+"party": "Republican",
+"vote": "ja"
+},
+"Cuellar|TX": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Culberson|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Cummings|MD": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Davis (AL)|AL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Davis (CA)|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Davis (IL)|IL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Davis (KY)|KY": {
+"party": "Republican",
+"vote": "nein"
+},
+"Davis, David|TN": {
+"party": "Republican",
+"vote": "nein"
+},
+"Davis, Lincoln|TN": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Davis, Tom|VA": {
+"party": "Republican",
+"vote": "ja"
+},
+"DeFazio|OR": {
+"party": "Democratic",
+"vote": "nein"
+},
+"DeGette|CO": {
+"party": "Democratic",
+"vote": "ja"
+},
+"DeLauro|CT": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Deal (GA)|GA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Delahunt|MA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Dent|PA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Diaz-Balart, L.|FL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Diaz-Balart, M.|FL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Dicks|WA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Dingell|MI": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Doggett|TX": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Donnelly|IN": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Doolittle|CA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Doyle|PA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Drake|VA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Dreier|CA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Duncan|TN": {
+"party": "Republican",
+"vote": "nein"
+},
+"Edwards (MD)|MD": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Edwards (TX)|TX": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Ehlers|MI": {
+"party": "Republican",
+"vote": "ja"
+},
+"Ellison|MN": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Ellsworth|IN": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Emanuel|IL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Emerson|MO": {
+"party": "Republican",
+"vote": "ja"
+},
+"Engel|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"English (PA)|PA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Eshoo|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Etheridge|NC": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Everett|AL": {
+"party": "Republican",
+"vote": "ja"
+},
+"Fallin|OK": {
+"party": "Republican",
+"vote": "nein"
+},
+"Farr|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Fattah|PA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Feeney|FL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Ferguson|NJ": {
+"party": "Republican",
+"vote": "ja"
+},
+"Filner|CA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Flake|AZ": {
+"party": "Republican",
+"vote": "nein"
+},
+"Forbes|VA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Fortenberry|NE": {
+"party": "Republican",
+"vote": "nein"
+},
+"Fossella|NY": {
+"party": "Republican",
+"vote": "ja"
+},
+"Foster|IL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Foxx|NC": {
+"party": "Republican",
+"vote": "nein"
+},
+"Frank (MA)|MA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Franks (AZ)|AZ": {
+"party": "Republican",
+"vote": "nein"
+},
+"Frelinghuysen|NJ": {
+"party": "Republican",
+"vote": "nein"
+},
+"Gallegly|CA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Garrett (NJ)|NJ": {
+"party": "Republican",
+"vote": "nein"
+},
+"Gerlach|PA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Giffords|AZ": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Gilchrest|MD": {
+"party": "Republican",
+"vote": "ja"
+},
+"Gillibrand|NY": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Gingrey|GA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Gohmert|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Gonzalez|TX": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Goode|VA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Goodlatte|VA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Gordon|TN": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Granger|TX": {
+"party": "Republican",
+"vote": "ja"
+},
+"Graves|MO": {
+"party": "Republican",
+"vote": "nein"
+},
+"Green, Al|TX": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Green, Gene|TX": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Grijalva|AZ": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Gutierrez|IL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Hall (NY)|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Hall (TX)|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Hare|IL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Harman|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Hastings (FL)|FL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Hastings (WA)|WA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Hayes|NC": {
+"party": "Republican",
+"vote": "nein"
+},
+"Heller|NV": {
+"party": "Republican",
+"vote": "nein"
+},
+"Hensarling|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Herger|CA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Herseth Sandlin|SD": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Higgins|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Hill|IN": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Hinchey|NY": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Hinojosa|TX": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Hirono|HI": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Hobson|OH": {
+"party": "Republican",
+"vote": "ja"
+},
+"Hodes|NH": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Hoekstra|MI": {
+"party": "Republican",
+"vote": "nein"
+},
+"Holden|PA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Holt|NJ": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Honda|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Hooley|OR": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Hoyer|MD": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Hulshof|MO": {
+"party": "Republican",
+"vote": "nein"
+},
+"Hunter|CA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Inglis (SC)|SC": {
+"party": "Republican",
+"vote": "ja"
+},
+"Inslee|WA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Israel|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Issa|CA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Jackson (IL)|IL": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Jackson-Lee (TX)|TX": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Jefferson|LA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Johnson (GA)|GA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Johnson (IL)|IL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Johnson, E. B.|TX": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Johnson, Sam|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Jones (NC)|NC": {
+"party": "Republican",
+"vote": "nein"
+},
+"Jordan|OH": {
+"party": "Republican",
+"vote": "nein"
+},
+"Kagen|WI": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Kanjorski|PA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Kaptur|OH": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Keller|FL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Kennedy|RI": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Kildee|MI": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Kilpatrick|MI": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Kind|WI": {
+"party": "Democratic",
+"vote": "ja"
+},
+"King (IA)|IA": {
+"party": "Republican",
+"vote": "nein"
+},
+"King (NY)|NY": {
+"party": "Republican",
+"vote": "ja"
+},
+"Kingston|GA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Kirk|IL": {
+"party": "Republican",
+"vote": "ja"
+},
+"Klein (FL)|FL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Kline (MN)|MN": {
+"party": "Republican",
+"vote": "ja"
+},
+"Knollenberg|MI": {
+"party": "Republican",
+"vote": "nein"
+},
+"Kucinich|OH": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Kuhl (NY)|NY": {
+"party": "Republican",
+"vote": "nein"
+},
+"LaHood|IL": {
+"party": "Republican",
+"vote": "ja"
+},
+"LaTourette|OH": {
+"party": "Republican",
+"vote": "nein"
+},
+"Lamborn|CO": {
+"party": "Republican",
+"vote": "nein"
+},
+"Lampson|TX": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Langevin|RI": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Larsen (WA)|WA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Larson (CT)|CT": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Latham|IA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Latta|OH": {
+"party": "Republican",
+"vote": "nein"
+},
+"Lee|CA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Levin|MI": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Lewis (CA)|CA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Lewis (GA)|GA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Lewis (KY)|KY": {
+"party": "Republican",
+"vote": "ja"
+},
+"Linder|GA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Lipinski|IL": {
+"party": "Democratic",
+"vote": "nein"
+},
+"LoBiondo|NJ": {
+"party": "Republican",
+"vote": "nein"
+},
+"Loebsack|IA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Lofgren, Zoe|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Lowey|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Lucas|OK": {
+"party": "Republican",
+"vote": "nein"
+},
+"Lungren, Daniel E.|CA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Lynch|MA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Mack|FL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Mahoney (FL)|FL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Maloney (NY)|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Manzullo|IL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Marchant|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Markey|MA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Marshall|GA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Matheson|UT": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Matsui|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"McCarthy (CA)|CA": {
+"party": "Republican",
+"vote": "nein"
+},
+"McCarthy (NY)|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"McCaul (TX)|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"McCollum (MN)|MN": {
+"party": "Democratic",
+"vote": "ja"
+},
+"McCotter|MI": {
+"party": "Republican",
+"vote": "nein"
+},
+"McCrery|LA": {
+"party": "Republican",
+"vote": "ja"
+},
+"McDermott|WA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"McGovern|MA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"McHenry|NC": {
+"party": "Republican",
+"vote": "nein"
+},
+"McHugh|NY": {
+"party": "Republican",
+"vote": "ja"
+},
+"McIntyre|NC": {
+"party": "Democratic",
+"vote": "nein"
+},
+"McKeon|CA": {
+"party": "Republican",
+"vote": "ja"
+},
+"McMorris Rodgers|WA": {
+"party": "Republican",
+"vote": "nein"
+},
+"McNerney|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"McNulty|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Meek (FL)|FL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Meeks (NY)|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Melancon|LA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Mica|FL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Michaud|ME": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Miller (FL)|FL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Miller (MI)|MI": {
+"party": "Republican",
+"vote": "nein"
+},
+"Miller (NC)|NC": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Miller, Gary|CA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Miller, George|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Mitchell|AZ": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Mollohan|WV": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Moore (KS)|KS": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Moore (WI)|WI": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Moran (KS)|KS": {
+"party": "Republican",
+"vote": "nein"
+},
+"Moran (VA)|VA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Murphy (CT)|CT": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Murphy, Patrick|PA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Murphy, Tim|PA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Murtha|PA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Musgrave|CO": {
+"party": "Republican",
+"vote": "nein"
+},
+"Myrick|NC": {
+"party": "Republican",
+"vote": "nein"
+},
+"Nadler|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Napolitano|CA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Neal (MA)|MA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Neugebauer|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Nunes|CA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Oberstar|MN": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Obey|WI": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Olver|MA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Ortiz|TX": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Pallone|NJ": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Pascrell|NJ": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Pastor|AZ": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Paul|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Payne|NJ": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Pearce|NM": {
+"party": "Republican",
+"vote": "nein"
+},
+"Pelosi|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Pence|IN": {
+"party": "Republican",
+"vote": "nein"
+},
+"Perlmutter|CO": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Peterson (MN)|MN": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Peterson (PA)|PA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Petri|WI": {
+"party": "Republican",
+"vote": "nein"
+},
+"Pickering|MS": {
+"party": "Republican",
+"vote": "ja"
+},
+"Pitts|PA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Platts|PA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Poe|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Pomeroy|ND": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Porter|NV": {
+"party": "Republican",
+"vote": "ja"
+},
+"Price (GA)|GA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Price (NC)|NC": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Pryce (OH)|OH": {
+"party": "Republican",
+"vote": "ja"
+},
+"Putnam|FL": {
+"party": "Republican",
+"vote": "ja"
+},
+"Radanovich|CA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Rahall|WV": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Ramstad|MN": {
+"party": "Republican",
+"vote": "nein"
+},
+"Rangel|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Regula|OH": {
+"party": "Republican",
+"vote": "ja"
+},
+"Rehberg|MT": {
+"party": "Republican",
+"vote": "nein"
+},
+"Reichert|WA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Renzi|AZ": {
+"party": "Republican",
+"vote": "nein"
+},
+"Reyes|TX": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Reynolds|NY": {
+"party": "Republican",
+"vote": "ja"
+},
+"Richardson|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Rodriguez|TX": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Rogers (AL)|AL": {
+"party": "Republican",
+"vote": "ja"
+},
+"Rogers (KY)|KY": {
+"party": "Republican",
+"vote": "ja"
+},
+"Rogers (MI)|MI": {
+"party": "Republican",
+"vote": "nein"
+},
+"Rohrabacher|CA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Ros-Lehtinen|FL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Roskam|IL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Ross|AR": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Rothman|NJ": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Roybal-Allard|CA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Royce|CA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Ruppersberger|MD": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Rush|IL": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Ryan (OH)|OH": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Ryan (WI)|WI": {
+"party": "Republican",
+"vote": "ja"
+},
+"Salazar|CO": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Sali|ID": {
+"party": "Republican",
+"vote": "nein"
+},
+"Sanchez, Loretta|CA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Sarbanes|MD": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Saxton|NJ": {
+"party": "Republican",
+"vote": "ja"
+},
+"Scalise|LA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Schakowsky|IL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Schiff|CA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Schmidt|OH": {
+"party": "Republican",
+"vote": "nein"
+},
+"Schwartz|PA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Scott (GA)|GA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Scott (VA)|VA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Sensenbrenner|WI": {
+"party": "Republican",
+"vote": "nein"
+},
+"Serrano|NY": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Sessions|TX": {
+"party": "Republican",
+"vote": "ja"
+},
+"Sestak|PA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Shadegg|AZ": {
+"party": "Republican",
+"vote": "nein"
+},
+"Shays|CT": {
+"party": "Republican",
+"vote": "ja"
+},
+"Shea-Porter|NH": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Sherman|CA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Shimkus|IL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Shuler|NC": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Shuster|PA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Simpson|ID": {
+"party": "Republican",
+"vote": "ja"
+},
+"Sires|NJ": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Skelton|MO": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Slaughter|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Smith (NE)|NE": {
+"party": "Republican",
+"vote": "nein"
+},
+"Smith (NJ)|NJ": {
+"party": "Republican",
+"vote": "nein"
+},
+"Smith (TX)|TX": {
+"party": "Republican",
+"vote": "ja"
+},
+"Smith (WA)|WA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Snyder|AR": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Solis|CA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Souder|IN": {
+"party": "Republican",
+"vote": "ja"
+},
+"Space|OH": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Speier|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Spratt|SC": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Stark|CA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Stearns|FL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Stupak|MI": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Sullivan|OK": {
+"party": "Republican",
+"vote": "nein"
+},
+"Sutton|OH": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Sánchez, Linda T.|CA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Tancredo|CO": {
+"party": "Republican",
+"vote": "ja"
+},
+"Tanner|TN": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Tauscher|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Taylor|MS": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Terry|NE": {
+"party": "Republican",
+"vote": "nein"
+},
+"Thompson (CA)|CA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Thompson (MS)|MS": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Thornberry|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Tiahrt|KS": {
+"party": "Republican",
+"vote": "nein"
+},
+"Tiberi|OH": {
+"party": "Republican",
+"vote": "nein"
+},
+"Tierney|MA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Towns|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Tsongas|MA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Turner|OH": {
+"party": "Republican",
+"vote": "nein"
+},
+"Udall (CO)|CO": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Udall (NM)|NM": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Upton|MI": {
+"party": "Republican",
+"vote": "ja"
+},
+"Van Hollen|MD": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Velázquez|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Visclosky|IN": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Walberg|MI": {
+"party": "Republican",
+"vote": "nein"
+},
+"Walden (OR)|OR": {
+"party": "Republican",
+"vote": "ja"
+},
+"Walsh (NY)|NY": {
+"party": "Republican",
+"vote": "ja"
+},
+"Walz (MN)|MN": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Wamp|TN": {
+"party": "Republican",
+"vote": "nein"
+},
+"Wasserman Schultz|FL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Waters|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Watson|CA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Watt|NC": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Waxman|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Weiner|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Welch (VT)|VT": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Weldon (FL)|FL": {
+"party": "Republican",
+"vote": "ja"
+},
+"Weller|IL": {
+"party": "Republican",
+"vote": "Not Voting"
+},
+"Westmoreland|GA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Wexler|FL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Whitfield (KY)|KY": {
+"party": "Republican",
+"vote": "nein"
+},
+"Wilson (NM)|NM": {
+"party": "Republican",
+"vote": "ja"
+},
+"Wilson (OH)|OH": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Wilson (SC)|SC": {
+"party": "Republican",
+"vote": "ja"
+},
+"Wittman (VA)|VA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Wolf|VA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Woolsey|CA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Wu|OR": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Yarmuth|KY": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Young (AK)|AK": {
+"party": "Republican",
+"vote": "nein"
+},
+"Young (FL)|FL": {
+"party": "Republican",
+"vote": "nein"
+}
+},
+"rc681": {
+"Abercrombie|HI": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Ackerman|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Aderholt|AL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Akin|MO": {
+"party": "Republican",
+"vote": "nein"
+},
+"Alexander|LA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Allen|ME": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Altmire|PA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Andrews|NJ": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Arcuri|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Baca|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Bachmann|MN": {
+"party": "Republican",
+"vote": "nein"
+},
+"Bachus|AL": {
+"party": "Republican",
+"vote": "ja"
+},
+"Baird|WA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Baldwin|WI": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Barrett (SC)|SC": {
+"party": "Republican",
+"vote": "ja"
+},
+"Barrow|GA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Bartlett (MD)|MD": {
+"party": "Republican",
+"vote": "nein"
+},
+"Barton (TX)|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Bean|IL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Becerra|CA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Berkley|NV": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Berman|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Berry|AR": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Biggert|IL": {
+"party": "Republican",
+"vote": "ja"
+},
+"Bilbray|CA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Bilirakis|FL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Bishop (GA)|GA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Bishop (NY)|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Bishop (UT)|UT": {
+"party": "Republican",
+"vote": "nein"
+},
+"Blackburn|TN": {
+"party": "Republican",
+"vote": "nein"
+},
+"Blumenauer|OR": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Blunt|MO": {
+"party": "Republican",
+"vote": "ja"
+},
+"Boehner|OH": {
+"party": "Republican",
+"vote": "ja"
+},
+"Bonner|AL": {
+"party": "Republican",
+"vote": "ja"
+},
+"Bono Mack|CA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Boozman|AR": {
+"party": "Republican",
+"vote": "ja"
+},
+"Boren|OK": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Boswell|IA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Boucher|VA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Boustany|LA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Boyd (FL)|FL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Boyda (KS)|KS": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Brady (PA)|PA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Brady (TX)|TX": {
+"party": "Republican",
+"vote": "ja"
+},
+"Braley (IA)|IA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Broun (GA)|GA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Brown (SC)|SC": {
+"party": "Republican",
+"vote": "ja"
+},
+"Brown, Corrine|FL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Brown-Waite, Ginny|FL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Buchanan|FL": {
+"party": "Republican",
+"vote": "ja"
+},
+"Burgess|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Burton (IN)|IN": {
+"party": "Republican",
+"vote": "nein"
+},
+"Butterfield|NC": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Buyer|IN": {
+"party": "Republican",
+"vote": "nein"
+},
+"Calvert|CA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Camp (MI)|MI": {
+"party": "Republican",
+"vote": "ja"
+},
+"Campbell (CA)|CA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Cannon|UT": {
+"party": "Republican",
+"vote": "ja"
+},
+"Cantor|VA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Capito|WV": {
+"party": "Republican",
+"vote": "nein"
+},
+"Capps|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Capuano|MA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Cardoza|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Carnahan|MO": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Carney|PA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Carson|IN": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Carter|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Castle|DE": {
+"party": "Republican",
+"vote": "ja"
+},
+"Castor|FL": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Cazayoux|LA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Chabot|OH": {
+"party": "Republican",
+"vote": "nein"
+},
+"Chandler|KY": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Childers|MS": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Clarke|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Clay|MO": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Cleaver|MO": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Clyburn|SC": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Coble|NC": {
+"party": "Republican",
+"vote": "ja"
+},
+"Cohen|TN": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Cole (OK)|OK": {
+"party": "Republican",
+"vote": "ja"
+},
+"Conaway|TX": {
+"party": "Republican",
+"vote": "ja"
+},
+"Conyers|MI": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Cooper|TN": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Costa|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Costello|IL": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Courtney|CT": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Cramer|AL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Crenshaw|FL": {
+"party": "Republican",
+"vote": "ja"
+},
+"Crowley|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Cubin|WY": {
+"party": "Republican",
+"vote": "ja"
+},
+"Cuellar|TX": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Culberson|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Cummings|MD": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Davis (AL)|AL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Davis (CA)|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Davis (IL)|IL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Davis (KY)|KY": {
+"party": "Republican",
+"vote": "nein"
+},
+"Davis, David|TN": {
+"party": "Republican",
+"vote": "nein"
+},
+"Davis, Lincoln|TN": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Davis, Tom|VA": {
+"party": "Republican",
+"vote": "ja"
+},
+"DeFazio|OR": {
+"party": "Democratic",
+"vote": "nein"
+},
+"DeGette|CO": {
+"party": "Democratic",
+"vote": "ja"
+},
+"DeLauro|CT": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Deal (GA)|GA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Delahunt|MA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Dent|PA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Diaz-Balart, L.|FL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Diaz-Balart, M.|FL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Dicks|WA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Dingell|MI": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Doggett|TX": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Donnelly|IN": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Doolittle|CA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Doyle|PA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Drake|VA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Dreier|CA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Duncan|TN": {
+"party": "Republican",
+"vote": "nein"
+},
+"Edwards (MD)|MD": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Edwards (TX)|TX": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Ehlers|MI": {
+"party": "Republican",
+"vote": "ja"
+},
+"Ellison|MN": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Ellsworth|IN": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Emanuel|IL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Emerson|MO": {
+"party": "Republican",
+"vote": "ja"
+},
+"Engel|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"English (PA)|PA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Eshoo|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Etheridge|NC": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Everett|AL": {
+"party": "Republican",
+"vote": "ja"
+},
+"Fallin|OK": {
+"party": "Republican",
+"vote": "ja"
+},
+"Farr|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Fattah|PA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Feeney|FL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Ferguson|NJ": {
+"party": "Republican",
+"vote": "ja"
+},
+"Filner|CA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Flake|AZ": {
+"party": "Republican",
+"vote": "nein"
+},
+"Forbes|VA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Fortenberry|NE": {
+"party": "Republican",
+"vote": "nein"
+},
+"Fossella|NY": {
+"party": "Republican",
+"vote": "ja"
+},
+"Foster|IL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Foxx|NC": {
+"party": "Republican",
+"vote": "nein"
+},
+"Frank (MA)|MA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Franks (AZ)|AZ": {
+"party": "Republican",
+"vote": "nein"
+},
+"Frelinghuysen|NJ": {
+"party": "Republican",
+"vote": "ja"
+},
+"Gallegly|CA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Garrett (NJ)|NJ": {
+"party": "Republican",
+"vote": "nein"
+},
+"Gerlach|PA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Giffords|AZ": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Gilchrest|MD": {
+"party": "Republican",
+"vote": "ja"
+},
+"Gillibrand|NY": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Gingrey|GA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Gohmert|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Gonzalez|TX": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Goode|VA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Goodlatte|VA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Gordon|TN": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Granger|TX": {
+"party": "Republican",
+"vote": "ja"
+},
+"Graves|MO": {
+"party": "Republican",
+"vote": "nein"
+},
+"Green, Al|TX": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Green, Gene|TX": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Grijalva|AZ": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Gutierrez|IL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Hall (NY)|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Hall (TX)|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Hare|IL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Harman|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Hastings (FL)|FL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Hastings (WA)|WA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Hayes|NC": {
+"party": "Republican",
+"vote": "nein"
+},
+"Heller|NV": {
+"party": "Republican",
+"vote": "nein"
+},
+"Hensarling|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Herger|CA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Herseth Sandlin|SD": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Higgins|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Hill|IN": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Hinchey|NY": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Hinojosa|TX": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Hirono|HI": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Hobson|OH": {
+"party": "Republican",
+"vote": "ja"
+},
+"Hodes|NH": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Hoekstra|MI": {
+"party": "Republican",
+"vote": "ja"
+},
+"Holden|PA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Holt|NJ": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Honda|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Hooley|OR": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Hoyer|MD": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Hulshof|MO": {
+"party": "Republican",
+"vote": "nein"
+},
+"Hunter|CA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Inglis (SC)|SC": {
+"party": "Republican",
+"vote": "ja"
+},
+"Inslee|WA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Israel|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Issa|CA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Jackson (IL)|IL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Jackson-Lee (TX)|TX": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Jefferson|LA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Johnson (GA)|GA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Johnson (IL)|IL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Johnson, E. B.|TX": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Johnson, Sam|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Jones (NC)|NC": {
+"party": "Republican",
+"vote": "nein"
+},
+"Jordan|OH": {
+"party": "Republican",
+"vote": "nein"
+},
+"Kagen|WI": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Kanjorski|PA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Kaptur|OH": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Keller|FL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Kennedy|RI": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Kildee|MI": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Kilpatrick|MI": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Kind|WI": {
+"party": "Democratic",
+"vote": "ja"
+},
+"King (IA)|IA": {
+"party": "Republican",
+"vote": "nein"
+},
+"King (NY)|NY": {
+"party": "Republican",
+"vote": "ja"
+},
+"Kingston|GA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Kirk|IL": {
+"party": "Republican",
+"vote": "ja"
+},
+"Klein (FL)|FL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Kline (MN)|MN": {
+"party": "Republican",
+"vote": "ja"
+},
+"Knollenberg|MI": {
+"party": "Republican",
+"vote": "ja"
+},
+"Kucinich|OH": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Kuhl (NY)|NY": {
+"party": "Republican",
+"vote": "ja"
+},
+"LaHood|IL": {
+"party": "Republican",
+"vote": "ja"
+},
+"LaTourette|OH": {
+"party": "Republican",
+"vote": "nein"
+},
+"Lamborn|CO": {
+"party": "Republican",
+"vote": "nein"
+},
+"Lampson|TX": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Langevin|RI": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Larsen (WA)|WA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Larson (CT)|CT": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Latham|IA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Latta|OH": {
+"party": "Republican",
+"vote": "nein"
+},
+"Lee|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Levin|MI": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Lewis (CA)|CA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Lewis (GA)|GA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Lewis (KY)|KY": {
+"party": "Republican",
+"vote": "ja"
+},
+"Linder|GA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Lipinski|IL": {
+"party": "Democratic",
+"vote": "nein"
+},
+"LoBiondo|NJ": {
+"party": "Republican",
+"vote": "nein"
+},
+"Loebsack|IA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Lofgren, Zoe|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Lowey|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Lucas|OK": {
+"party": "Republican",
+"vote": "nein"
+},
+"Lungren, Daniel E.|CA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Lynch|MA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Mack|FL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Mahoney (FL)|FL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Maloney (NY)|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Manzullo|IL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Marchant|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Markey|MA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Marshall|GA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Matheson|UT": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Matsui|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"McCarthy (CA)|CA": {
+"party": "Republican",
+"vote": "nein"
+},
+"McCarthy (NY)|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"McCaul (TX)|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"McCollum (MN)|MN": {
+"party": "Democratic",
+"vote": "ja"
+},
+"McCotter|MI": {
+"party": "Republican",
+"vote": "nein"
+},
+"McCrery|LA": {
+"party": "Republican",
+"vote": "ja"
+},
+"McDermott|WA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"McGovern|MA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"McHenry|NC": {
+"party": "Republican",
+"vote": "nein"
+},
+"McHugh|NY": {
+"party": "Republican",
+"vote": "ja"
+},
+"McIntyre|NC": {
+"party": "Democratic",
+"vote": "nein"
+},
+"McKeon|CA": {
+"party": "Republican",
+"vote": "ja"
+},
+"McMorris Rodgers|WA": {
+"party": "Republican",
+"vote": "nein"
+},
+"McNerney|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"McNulty|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Meek (FL)|FL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Meeks (NY)|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Melancon|LA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Mica|FL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Michaud|ME": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Miller (FL)|FL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Miller (MI)|MI": {
+"party": "Republican",
+"vote": "nein"
+},
+"Miller (NC)|NC": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Miller, Gary|CA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Miller, George|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Mitchell|AZ": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Mollohan|WV": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Moore (KS)|KS": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Moore (WI)|WI": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Moran (KS)|KS": {
+"party": "Republican",
+"vote": "nein"
+},
+"Moran (VA)|VA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Murphy (CT)|CT": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Murphy, Patrick|PA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Murphy, Tim|PA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Murtha|PA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Musgrave|CO": {
+"party": "Republican",
+"vote": "nein"
+},
+"Myrick|NC": {
+"party": "Republican",
+"vote": "ja"
+},
+"Nadler|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Napolitano|CA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Neal (MA)|MA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Neugebauer|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Nunes|CA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Oberstar|MN": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Obey|WI": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Olver|MA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Ortiz|TX": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Pallone|NJ": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Pascrell|NJ": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Pastor|AZ": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Paul|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Payne|NJ": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Pearce|NM": {
+"party": "Republican",
+"vote": "nein"
+},
+"Pelosi|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Pence|IN": {
+"party": "Republican",
+"vote": "nein"
+},
+"Perlmutter|CO": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Peterson (MN)|MN": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Peterson (PA)|PA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Petri|WI": {
+"party": "Republican",
+"vote": "nein"
+},
+"Pickering|MS": {
+"party": "Republican",
+"vote": "ja"
+},
+"Pitts|PA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Platts|PA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Poe|TX": {
+"party": "Republican",
+"vote": "nein"
+},
+"Pomeroy|ND": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Porter|NV": {
+"party": "Republican",
+"vote": "ja"
+},
+"Price (GA)|GA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Price (NC)|NC": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Pryce (OH)|OH": {
+"party": "Republican",
+"vote": "ja"
+},
+"Putnam|FL": {
+"party": "Republican",
+"vote": "ja"
+},
+"Radanovich|CA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Rahall|WV": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Ramstad|MN": {
+"party": "Republican",
+"vote": "ja"
+},
+"Rangel|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Regula|OH": {
+"party": "Republican",
+"vote": "ja"
+},
+"Rehberg|MT": {
+"party": "Republican",
+"vote": "nein"
+},
+"Reichert|WA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Renzi|AZ": {
+"party": "Republican",
+"vote": "nein"
+},
+"Reyes|TX": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Reynolds|NY": {
+"party": "Republican",
+"vote": "ja"
+},
+"Richardson|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Rodriguez|TX": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Rogers (AL)|AL": {
+"party": "Republican",
+"vote": "ja"
+},
+"Rogers (KY)|KY": {
+"party": "Republican",
+"vote": "ja"
+},
+"Rogers (MI)|MI": {
+"party": "Republican",
+"vote": "nein"
+},
+"Rohrabacher|CA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Ros-Lehtinen|FL": {
+"party": "Republican",
+"vote": "ja"
+},
+"Roskam|IL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Ross|AR": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Rothman|NJ": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Roybal-Allard|CA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Royce|CA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Ruppersberger|MD": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Rush|IL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Ryan (OH)|OH": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Ryan (WI)|WI": {
+"party": "Republican",
+"vote": "ja"
+},
+"Salazar|CO": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Sali|ID": {
+"party": "Republican",
+"vote": "nein"
+},
+"Sanchez, Loretta|CA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Sarbanes|MD": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Saxton|NJ": {
+"party": "Republican",
+"vote": "ja"
+},
+"Scalise|LA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Schakowsky|IL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Schiff|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Schmidt|OH": {
+"party": "Republican",
+"vote": "ja"
+},
+"Schwartz|PA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Scott (GA)|GA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Scott (VA)|VA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Sensenbrenner|WI": {
+"party": "Republican",
+"vote": "nein"
+},
+"Serrano|NY": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Sessions|TX": {
+"party": "Republican",
+"vote": "ja"
+},
+"Sestak|PA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Shadegg|AZ": {
+"party": "Republican",
+"vote": "ja"
+},
+"Shays|CT": {
+"party": "Republican",
+"vote": "ja"
+},
+"Shea-Porter|NH": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Sherman|CA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Shimkus|IL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Shuler|NC": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Shuster|PA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Simpson|ID": {
+"party": "Republican",
+"vote": "ja"
+},
+"Sires|NJ": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Skelton|MO": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Slaughter|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Smith (NE)|NE": {
+"party": "Republican",
+"vote": "nein"
+},
+"Smith (NJ)|NJ": {
+"party": "Republican",
+"vote": "nein"
+},
+"Smith (TX)|TX": {
+"party": "Republican",
+"vote": "ja"
+},
+"Smith (WA)|WA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Snyder|AR": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Solis|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Souder|IN": {
+"party": "Republican",
+"vote": "ja"
+},
+"Space|OH": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Speier|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Spratt|SC": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Stark|CA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Stearns|FL": {
+"party": "Republican",
+"vote": "nein"
+},
+"Stupak|MI": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Sullivan|OK": {
+"party": "Republican",
+"vote": "ja"
+},
+"Sutton|OH": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Sánchez, Linda T.|CA": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Tancredo|CO": {
+"party": "Republican",
+"vote": "ja"
+},
+"Tanner|TN": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Tauscher|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Taylor|MS": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Terry|NE": {
+"party": "Republican",
+"vote": "ja"
+},
+"Thompson (CA)|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Thompson (MS)|MS": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Thornberry|TX": {
+"party": "Republican",
+"vote": "ja"
+},
+"Tiahrt|KS": {
+"party": "Republican",
+"vote": "nein"
+},
+"Tiberi|OH": {
+"party": "Republican",
+"vote": "ja"
+},
+"Tierney|MA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Towns|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Tsongas|MA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Turner|OH": {
+"party": "Republican",
+"vote": "nein"
+},
+"Udall (CO)|CO": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Udall (NM)|NM": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Upton|MI": {
+"party": "Republican",
+"vote": "ja"
+},
+"Van Hollen|MD": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Velázquez|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Visclosky|IN": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Walberg|MI": {
+"party": "Republican",
+"vote": "nein"
+},
+"Walden (OR)|OR": {
+"party": "Republican",
+"vote": "ja"
+},
+"Walsh (NY)|NY": {
+"party": "Republican",
+"vote": "ja"
+},
+"Walz (MN)|MN": {
+"party": "Democratic",
+"vote": "nein"
+},
+"Wamp|TN": {
+"party": "Republican",
+"vote": "ja"
+},
+"Wasserman Schultz|FL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Waters|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Watson|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Watt|NC": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Waxman|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Weiner|NY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Welch (VT)|VT": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Weldon (FL)|FL": {
+"party": "Republican",
+"vote": "ja"
+},
+"Weller|IL": {
+"party": "Republican",
+"vote": "ja"
+},
+"Westmoreland|GA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Wexler|FL": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Whitfield (KY)|KY": {
+"party": "Republican",
+"vote": "nein"
+},
+"Wilson (NM)|NM": {
+"party": "Republican",
+"vote": "ja"
+},
+"Wilson (OH)|OH": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Wilson (SC)|SC": {
+"party": "Republican",
+"vote": "ja"
+},
+"Wittman (VA)|VA": {
+"party": "Republican",
+"vote": "nein"
+},
+"Wolf|VA": {
+"party": "Republican",
+"vote": "ja"
+},
+"Woolsey|CA": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Wu|OR": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Yarmuth|KY": {
+"party": "Democratic",
+"vote": "ja"
+},
+"Young (AK)|AK": {
+"party": "Republican",
+"vote": "nein"
+},
+"Young (FL)|FL": {
+"party": "Republican",
+"vote": "nein"
+}
+}
+}

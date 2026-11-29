@@ -1,0 +1,196 @@
+{
+ "id": "gb3_herkunft",
+ "mechanismus": "Weitergabe über eine vertrauenswürdige Stelle löscht die Herkunft",
+ "bezug": [
+  "W1-02",
+  "W1-03",
+  "W1-04",
+  "W1-10"
+ ],
+ "frage": "Hängt die Überzeugung der Empfängerin davon ab, ob die Information ursprünglich von einer interessierten Partei stammt?",
+ "ticks": 2,
+ "options": {
+  "depth": 0,
+  "default_trust": 0.5,
+  "stop_when_quiet": false
+ },
+ "entities": {
+  "partei": {
+   "type": "person"
+  },
+  "neutral": {
+   "type": "person"
+  },
+  "mittler": {
+   "type": "person"
+  },
+  "aufsicht": {
+   "type": "person"
+  },
+  "lage": {
+   "type": "sache",
+   "attrs": {
+    "angriff": false,
+    "quelle_partei": true
+   }
+  }
+ },
+ "relations": [],
+ "priors": {
+  "lage.angriff": [
+   [
+    true,
+    0.2
+   ],
+   [
+    false,
+    0.8
+   ]
+  ]
+ },
+ "actors": {
+  "partei": {
+   "interests": {}
+  },
+  "neutral": {
+   "interests": {}
+  },
+  "mittler": {
+   "interests": {}
+  },
+  "aufsicht": {
+   "interests": {}
+  }
+ },
+ "rules": [
+  {
+   "id": "hinweis_partei",
+   "when": [
+    "get",
+    "lage",
+    "quelle_partei"
+   ],
+   "do": [
+    {
+     "tell": [
+      "lage",
+      "angriff"
+     ],
+     "to": "mittler",
+     "value": true
+    }
+   ],
+   "credibility": 0.3
+  },
+  {
+   "id": "hinweis_neutral",
+   "when": [
+    "not",
+    [
+     "get",
+     "lage",
+     "quelle_partei"
+    ]
+   ],
+   "do": [
+    {
+     "tell": [
+      "lage",
+      "angriff"
+     ],
+     "to": "mittler",
+     "value": true
+    }
+   ],
+   "credibility": 0.9
+  },
+  {
+   "id": "weitergabe",
+   "when": [
+    ">",
+    [
+     "bel",
+     "mittler",
+     "lage",
+     "angriff"
+    ],
+    0.3
+   ],
+   "do": [
+    {
+     "tell": [
+      "lage",
+      "angriff"
+     ],
+     "to": "aufsicht",
+     "value": true
+    }
+   ],
+   "credibility": 0.9
+  }
+ ],
+ "variants": {
+  "neutral": {
+   "set": {
+    "lage.quelle_partei": false
+   }
+  }
+ },
+ "checks": [
+  {
+   "text": "Beobachtet: Der Mittler gewichtet nach Herkunft (0,3 bzw. 0,9).",
+   "expect": [
+    "<",
+    [
+     "bel",
+     "mittler",
+     "lage",
+     "angriff"
+    ],
+    0.5
+   ]
+  },
+  {
+   "variant": "neutral",
+   "text": "Beobachtet (Variante neutral): Mittler 0,92.",
+   "expect": [
+    ">",
+    [
+     "bel",
+     "mittler",
+     "lage",
+     "angriff"
+    ],
+    0.9
+   ]
+  },
+  {
+   "text": "Beobachtet: Die Aufsicht hat in beiden Herkunftsfällen dieselbe Überzeugung (0,92), weil sie nur den Mittler hört; die Herkunft geht verloren.",
+   "expect": [
+    "==",
+    [
+     "bel",
+     "aufsicht",
+     "lage",
+     "angriff"
+    ],
+    0.92
+   ]
+  },
+  {
+   "variant": "neutral",
+   "text": "Beobachtet (Variante neutral): Aufsicht ebenfalls 0,92.",
+   "expect": [
+    "==",
+    [
+     "bel",
+     "aufsicht",
+     "lage",
+     "angriff"
+    ],
+    0.92
+   ]
+  }
+ ],
+ "hinweis": "Weitergaben sind Reaktionen der Welt (Regeln); ihre Glaubwürdigkeit steht für das Vertrauen des Hörers in die jeweilige Stelle: Partei 0,3, neutrale Quelle 0,9, Mittler 0,9."
+}

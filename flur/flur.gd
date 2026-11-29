@@ -14,6 +14,12 @@ const HINTERZIMMER := "res://hinterzimmer/hinterzimmer.tscn"
 const AKTE := "res://akte/akte.tscn"
 ## Versuch „Zwei Bücher“ (docs/karriere-versuch-2026-11.md). Rückbau: diese Zeile, den Eintrag unten und karriere_kern/ entfernen.
 const VERSUCH := "res://karriere_kern/versuch.tscn"
+## Versuch 02 „Die Linde“ (docs/grammatik-experiment-02-plan.md): nur sichtbar, wenn eingeschaltet (Startargument --versuch-hof02
+## oder user://versuche.cfg mit [versuche] hof02=true). Rückbau: diese Zeilen, _versuch_hof02_aktiv und den Eintrag unten entfernen.
+const VERSUCH_HOF02 := "res://grammatik/vorgang_ansicht.tscn"
+const VERSUCHE_CFG := "user://versuche.cfg"
+## Nur für Tests: erzwingt den Zustand der Einschaltung (null = aus Startargument und Datei lesen).
+static var force_hof02: Variant = null
 ## Erster Vorgang der gemeinsamen Welt (Spezifikation 0.1, Kap. 9), Etappe E1.
 const INNENHOF := "res://amt/vorgang.tscn"
 ## Eine Einstellungsseite für alle Spiele: DAMEs Seite (Sprache, Ton, Musik, Vollbild) gilt app-weit.
@@ -78,7 +84,10 @@ func _ready() -> void:
 	row.alignment = BoxContainer.ALIGNMENT_CENTER
 	row.add_theme_constant_override("separation", 24)
 	column.add_child(row)
-	for extra in [["Akte", AKTE], ["Einstellungen", EINSTELLUNGEN], ["Versuch", VERSUCH]]:
+	var extras := [["Akte", AKTE], ["Einstellungen", EINSTELLUNGEN], ["Versuch", VERSUCH]]
+	if versuch_hof02_aktiv():
+		extras.append(["Versuch: Die Linde", VERSUCH_HOF02])
+	for extra in extras:
 		var b := Button.new()
 		b.text = LatteText.t(extra[0])
 		b.custom_minimum_size = Vector2(190, 44)
@@ -92,6 +101,18 @@ func _ready() -> void:
 		note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		note.custom_minimum_size = Vector2(700, 0)
 		column.add_child(note)
+
+
+## Versuch 02 eingeschaltet? Standard: aus. Der Flur sieht dann genauso aus wie ohne Versuch.
+static func versuch_hof02_aktiv() -> bool:
+	if force_hof02 != null:
+		return bool(force_hof02)
+	if OS.get_cmdline_user_args().has("--versuch-hof02") or OS.get_cmdline_args().has("--versuch-hof02"):
+		return true
+	var cfg := ConfigFile.new()
+	if cfg.load(VERSUCHE_CFG) == OK:
+		return bool(cfg.get_value("versuche", "hof02", false))
+	return false
 
 
 ## Ein Portal: hoher dunkler Block mit Doppelrahmen wie ein Türgewände, Zahl oben, Name in der Mitte, Beschreibung unten.

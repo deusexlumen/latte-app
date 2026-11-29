@@ -1,0 +1,14 @@
+{"id": "gb5_reihenfolge", "mechanismus": "Widersprechende Hinweise verschieden vertrauenswürdiger Quellen (Presse gegen Testat)", "bezug": ["W2-04", "W2-05"],
+ "frage": "Hängt das Ergebnis von der Reihenfolge ab, in der eine Bank widersprechende Hinweise erhält?",
+ "ticks": 3, "options": {"depth": 0, "stop_when_quiet": false},
+ "entities": {"bank": {"type": "person"}, "vorwurf": {"type": "sache", "attrs": {"zutreffend": true}}, "lage": {"type": "sache", "attrs": {"presse_zuerst": true}}},
+ "priors": {"vorwurf.zutreffend": [[true, 0.5], [false, 0.5]]},
+ "actors": {"bank": {"interests": {}}},
+ "rules": [
+  {"id": "presse", "every": "tick", "credibility": 0.6, "when": ["==", ["tick"], ["if", ["get", "lage", "presse_zuerst"], 1, 2]], "do": [{"tell": ["vorwurf", "zutreffend"], "to": "bank", "value": true}]},
+  {"id": "testat", "every": "tick", "credibility": 0.9, "when": ["==", ["tick"], ["if", ["get", "lage", "presse_zuerst"], 2, 1]], "do": [{"tell": ["vorwurf", "zutreffend"], "to": "bank", "value": false}]}],
+ "variants": {"testat_zuerst": {"set": {"lage.presse_zuerst": false}}},
+ "checks": [
+  {"text": "Beobachtet: Presse zuerst, dann Testat: 0,08.", "expect": ["==", ["bel", "bank", "vorwurf", "zutreffend"], 0.08]},
+  {"variant": "testat_zuerst", "text": "Beobachtet: Testat zuerst, dann Presse: 0,62. Dieselben Hinweise, entgegengesetztes Urteil.", "expect": ["==", ["bel", "bank", "vorwurf", "zutreffend"], 0.62]}]
+}
