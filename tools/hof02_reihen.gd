@@ -197,7 +197,9 @@ static func execute(r: Dictionary) -> Dictionary:
 				mine.append("T%d %s" % [int(e["tick"]), e["decision"]["chosen"]])
 			else:
 				npc.append("T%d %s: %s" % [int(e["tick"]), who, e["decision"]["chosen"]])
-		if e.has("decision") and not bool(e["decision"].get("by_player", false)):
+		# Korrektur K1 (nach dem Einfrieren, vor jedem Ergebnis): Spielerentscheidungen über die Kennung ausschließen.
+		# Vorher über "by_player"; das fehlt beim Abwarten des Spielers, weil der Kern den Datensatz neu baut (Laufzeitfehler).
+		if e.has("decision") and who != str(scn["player"]):
 			var best := float(e["decision"]["u"])
 			var n := 0
 			for o in e["decision"]["options"]:
@@ -274,5 +276,7 @@ static func agency(S: Dictionary, player: String) -> Dictionary:
 static func print_protocol(S: Dictionary) -> void:
 	for e in S["log"]:
 		print("  ", G.describe(e))
-		if e.has("decision") and not bool(e["decision"].get("by_player", false)):
+		# Korrektur K1 (nach dem Einfrieren, vor jedem Ergebnis): Spielerentscheidungen über die Kennung ausschließen.
+		# Vorher über "by_player"; das fehlt beim Abwarten des Spielers, weil der Kern den Datensatz neu baut (Laufzeitfehler).
+		if e.has("decision") and who != str(scn["player"]):
 			print("      Optionen: ", e["decision"]["options"])
