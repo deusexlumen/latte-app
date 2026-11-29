@@ -22,7 +22,7 @@ Eine unterschiedliche Datenstruktur allein beweist noch keine bedeutsame Entsche
 
 **Was das nicht belegt:** dass diese Wege grundsätzlich unmöglich wären. Der Befund „kein Zugang zum Reparaturnachweis“ ruht auf zwei Setzungen der Probe (siehe „Zwei Setzungen, die den Befund tragen“). Er ist auch kein beobachtetes Spielerlebnis: Kein Mensch hat diese Welt gespielt.
 
-> **Review des Nutzers, 16.11. (PR #29):** Forschungsstand, kein Spielnachweis und keine Integrationsfreigabe. Keine zusätzliche Regel, keine Verbindung der Welten, kein Ersatzweg. Nächster Schritt sind die fünf unvorbereiteten Spieltests des unveränderten BANK-01.
+> **Review des Nutzers, 16.11. (PR #29, am 29.11. als Forschungsstand nach `main` gemergt):** Forschungsstand, kein Spielnachweis und keine Integrationsfreigabe. Keine zusätzliche Regel, keine Verbindung der Welten, kein Ersatzweg. Nächster Schritt sind die fünf unvorbereiteten Spieltests des unveränderten BANK-01.
 
 ## Festgelegt vor dem Versuch
 
