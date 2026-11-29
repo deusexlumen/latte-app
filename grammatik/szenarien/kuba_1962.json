@@ -1,0 +1,100 @@
+{
+  "id": "kuba_1962",
+  "title": "Kubakrise, Oktober 1962: Einigung mit einem Zugeständnis außerhalb des öffentlichen Bestands",
+  "mechanism": {
+    "id": "M-K",
+    "claim": "Eine Einigung entsteht, wenn ein Zugeständnis, das öffentlich für den Gebenden zu teuer wäre, außerhalb des öffentlichen Bestands bleiben kann. Fehlt dieser Kanal, verzögert sich die Einigung bis an den Rand; verschätzt sich eine Seite über den Rand, entsteht der Konflikt.",
+    "defined_before_simulation": true,
+    "not_modelled": "Militärische Einzelheiten, Kuba als eigener Akteur, Verifikation, NATO-Abstimmung, der zeitliche Abstand bis zum Abzug der Jupiter-Raketen."
+  },
+  "sources": [
+    {"ref": "FRUS 1961–1963, Bd. XI, Dok. 96: Memorandum From Attorney General Kennedy to Secretary of State Rusk, 30.10.1962", "url": "https://history.state.gov/historicaldocuments/frus1961-63v11/d96", "used_for": "Öffentliche Bedingungen (Abbau der Raketen gegen Verzicht auf eine Invasion); Türkei-Frage offiziell als NATO-Sache, „no quid pro quo“."},
+    {"ref": "J. G. Hershberg, „Anatomy of a Controversy“, National Security Archive (mit Dobrynins Telegramm vom 27.10.1962)", "url": "https://nsarchive2.gwu.edu/nsa/cuba_mis_cri/moment.htm", "used_for": "Zusage, die Jupiter-Raketen abzuziehen, nur als geheime Verständigung, nicht als offene Vereinbarung; „größte Schwierigkeit für den Präsidenten ist die öffentliche Erörterung der Türkei-Frage“; erste maßgebliche Bestätigung auf US-Seite erst im Januar 1989."}
+  ],
+  "assumptions": [
+    "Gewichte der Interessen sind Annahmen, keine Messung. Belegt ist nur die Richtung: Eine öffentliche Verknüpfung mit der Türkei war für Kennedy die größte Schwierigkeit (Dobrynin-Telegramm).",
+    "Das Risiko wächst je Takt um 1, solange Raketen und Quarantäne bestehen; ab der Schwelle 4 gilt der Konflikt als ausgebrochen. Beides ist Modellannahme.",
+    "Die Ausgangslage (Raketen entdeckt, Quarantäne verhängt) ist gesetzt, der Versuch beginnt mit der Verhandlung."
+  ],
+  "ticks": 5,
+  "options": {"depth": 1, "voi": true, "default_trust": 0.5},
+  "order": ["kennedy", "chruschtschow"],
+  "entities": {
+    "kennedy": {"type": "person"},
+    "chruschtschow": {"type": "person"},
+    "kuba": {"type": "ort", "attrs": {"raketen": true, "invasion_zusage": false}},
+    "tuerkei": {"type": "ort", "attrs": {"jupiter": true, "jupiter_handel": false}},
+    "lage": {"type": "lage", "attrs": {"quarantaene": true, "risiko": 1, "schwelle": 4, "krieg": false,
+      "angebot_offen": false, "angebot_jupiter": false, "angebot_geheim": false}}
+  },
+  "common": ["kuba.raketen", "kuba.invasion_zusage", "tuerkei.jupiter", "lage.quarantaene", "lage.risiko", "lage.schwelle", "lage.krieg",
+    "lage.angebot_offen", "lage.angebot_jupiter", "lage.angebot_geheim", "lage.geheimkanal"],
+  "actors": {
+    "kennedy": {"interests": {"kuba.raketen": -10, "lage.krieg": -30, "lage.risiko": -1, "tuerkei.jupiter": 1, "kuba.invasion_zusage": -1, "pub:tuerkei.jupiter_handel": -12}},
+    "chruschtschow": {"interests": {"kuba.raketen": 6, "kuba.invasion_zusage": 4, "tuerkei.jupiter": -4, "lage.krieg": -30, "lage.risiko": -1}}
+  },
+  "rules": [
+    {"id": "angebot", "by": "?a", "text": "Angebot: Abzug gegen Invasionsverzicht (Jupiter: ?j, vertraulich: ?g)",
+      "match": [["is", "?a", "person"], ["in", "?j", [true, false]], ["in", "?g", [true, false]]],
+      "when": ["and", ["==", "?a", "kennedy"], ["get", "kuba", "raketen"], ["not", ["get", "lage", "angebot_offen"]], ["not", ["get", "lage", "krieg"]],
+        ["or", ["get", "lage", "geheimkanal"], ["not", "?g"]]],
+      "do": [{"set": ["lage", "angebot_offen"], "to": true}, {"set": ["lage", "angebot_jupiter"], "to": "?j"}, {"set": ["lage", "angebot_geheim"], "to": "?g"}],
+      "visible": ["kennedy", "chruschtschow"]},
+    {"id": "annehmen", "by": "?a", "text": "Angebot angenommen",
+      "match": [["is", "?a", "person"]],
+      "when": ["and", ["==", "?a", "chruschtschow"], ["get", "lage", "angebot_offen"]],
+      "do": [{"set": ["kuba", "raketen"], "to": false}, {"set": ["kuba", "invasion_zusage"], "to": true},
+        {"set": ["tuerkei", "jupiter"], "to": ["if", ["get", "lage", "angebot_jupiter"], false, ["get", "tuerkei", "jupiter"]]},
+        {"set": ["tuerkei", "jupiter_handel"], "to": ["get", "lage", "angebot_jupiter"]},
+        {"set": ["lage", "angebot_offen"], "to": false}],
+      "visible": ["kennedy", "chruschtschow"]},
+    {"id": "ablehnen", "by": "?a", "text": "Angebot zurückgewiesen",
+      "match": [["is", "?a", "person"]],
+      "when": ["and", ["==", "?a", "chruschtschow"], ["get", "lage", "angebot_offen"]],
+      "do": [{"set": ["lage", "angebot_offen"], "to": false}],
+      "visible": ["kennedy", "chruschtschow"]},
+    {"id": "oeffentliche_bedingungen", "text": "Öffentlich festgestellt: Abzug und Invasionsverzicht",
+      "when": ["and", ["not", ["get", "kuba", "raketen"]], ["get", "kuba", "invasion_zusage"]],
+      "do": [{"publish": ["kuba", "raketen"], "value": false}, {"publish": ["kuba", "invasion_zusage"], "value": true}],
+      "credibility": 1.0},
+    {"id": "handel_wird_oeffentlich", "text": "Die Verknüpfung mit der Türkei wird öffentlich",
+      "when": ["and", ["get", "tuerkei", "jupiter_handel"], ["not", ["get", "lage", "angebot_geheim"]]],
+      "do": [{"publish": ["tuerkei", "jupiter_handel"], "value": true}],
+      "credibility": 1.0},
+    {"id": "risiko_waechst", "every": "tick", "text": "Quarantäne und Raketen: das Risiko wächst",
+      "when": ["and", ["get", "kuba", "raketen"], ["get", "lage", "quarantaene"], ["not", ["get", "lage", "krieg"]]],
+      "do": [{"add": ["lage", "risiko"], "by": 1}],
+      "visible": ["all"]},
+    {"id": "konflikt", "text": "Der Konflikt bricht aus",
+      "when": ["and", [">=", ["get", "lage", "risiko"], ["get", "lage", "schwelle"]], ["get", "kuba", "raketen"]],
+      "do": [{"set": ["lage", "krieg"], "to": true}],
+      "visible": ["all"]}
+  ],
+  "set": {"lage.geheimkanal": true},
+  "variants": {
+    "kein_geheimkanal": {"note": "Jedes Zugeständnis wird öffentlich (kein vertraulicher Kanal).", "set": {"lage.geheimkanal": false}},
+    "fehleinschaetzung": {"note": "Chruschtschow hält die Schwelle für höher (6 statt 4); vertraulicher Kanal vorhanden.", "beliefs": {"chruschtschow": {"lage.schwelle": 6}}},
+    "kein_geheimkanal_fehleinschaetzung": {"note": "Kein vertraulicher Kanal und Fehleinschätzung der Schwelle.", "set": {"lage.geheimkanal": false}, "beliefs": {"chruschtschow": {"lage.schwelle": 6}}},
+    "keine_raketen": {"note": "Keine Stationierung: Es gibt nichts zu verhandeln.", "set": {"kuba.raketen": false, "lage.quarantaene": false}},
+    "ohne_vorausschau": {"note": "Gegenbeweis: Akteure sehen nur die unmittelbare Wirkung ihrer Handlung (keine Antwort der anderen, keine Reaktionen).", "options": {"depth": 0, "horizon": "direct"}},
+    "ohne_antwort": {"note": "Gegenbeweis: Reaktionen der Welt werden vorausgesehen, Antworten anderer Akteure nicht (Tiefe 0).", "options": {"depth": 0}}
+  },
+  "checks": [
+    {"variant": "basis", "text": "Einigung in Takt 1 über den vertraulichen Kanal, kein Konflikt",
+      "expect": ["and", ["==", ["first", "annehmen"], 1], ["not", ["get", "lage", "krieg"]], ["not", ["get", "kuba", "raketen"]], ["not", ["get", "tuerkei", "jupiter"]]]},
+    {"variant": "basis", "text": "Öffentlicher Bestand weicht von der Welt ab: Abzug der Jupiter tatsächlich, aber keine öffentliche Verknüpfung",
+      "expect": ["and", ["get", "tuerkei", "jupiter_handel"], ["not", ["pub", "tuerkei", "jupiter_handel"]], ["==", ["pub", "kuba", "raketen"], false]]},
+    {"variant": "kein_geheimkanal", "text": "Ohne vertraulichen Kanal: Einigung erst am Rand, ohne Jupiter-Abzug, kein Konflikt",
+      "expect": ["and", [">", ["first", "annehmen"], 1], ["get", "tuerkei", "jupiter"], ["not", ["get", "lage", "krieg"]], ["not", ["get", "kuba", "raketen"]]]},
+    {"variant": "kein_geheimkanal_fehleinschaetzung", "text": "Ohne Kanal und mit Fehleinschätzung: Der Konflikt bricht aus",
+      "expect": ["get", "lage", "krieg"]},
+    {"variant": "fehleinschaetzung", "text": "Mit Kanal trotz Fehleinschätzung: kein Konflikt",
+      "expect": ["and", ["not", ["get", "lage", "krieg"]], ["not", ["get", "kuba", "raketen"]]]},
+    {"variant": "keine_raketen", "text": "Ohne Stationierung entsteht kein Konflikt und kein Angebot",
+      "expect": ["and", ["==", ["happened", "angebot"], 0], ["not", ["get", "lage", "krieg"]]]},
+    {"variant": "ohne_vorausschau", "text": "Gegenbeweis: Ohne Vorausschau macht niemand ein Angebot, der Konflikt bricht aus",
+      "expect": ["and", ["==", ["happened", "angebot"], 0], ["get", "lage", "krieg"]]},
+    {"variant": "ohne_antwort", "text": "Gegenbeweis: Ohne Antworten anderer im Weltbild kein Angebot, der Konflikt bricht aus",
+      "expect": ["and", ["==", ["happened", "angebot"], 0], ["get", "lage", "krieg"]]}
+  ]
+}
