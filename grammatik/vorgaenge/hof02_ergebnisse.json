@@ -1,0 +1,4098 @@
+{
+  "kern_sha256": "0d98a981d6fcb6da065d06d3e61e229a3a38b9e82a033258355f3468ccb2f168",
+  "szenario_sha256": "6c215ae59d8f6abf070a43be3ac23af6fb3ec3e776640890e49f8e7c6a71bc10",
+  "abbruch": "R3: Lauf R3-basis-P7 dauerte 137995 ms (Abbruchkriterium 120 s); R6: Lauf R6-brehm-hof.verletzt-x0 dauerte 194748 ms (Abbruchkriterium 120 s); R7: Lauf R7-basis-T1-sagen(brehm,true) dauerte 126833 ms (Abbruchkriterium 120 s)",
+  "abbrueche": {
+    "R3": "Lauf R3-basis-P7 dauerte 137995 ms (Abbruchkriterium 120 s)",
+    "R6": "Lauf R6-brehm-hof.verletzt-x0 dauerte 194748 ms (Abbruchkriterium 120 s)",
+    "R7": "Lauf R7-basis-T1-sagen(brehm,true) dauerte 126833 ms (Abbruchkriterium 120 s)"
+  },
+  "geplant": 130,
+  "laeufe": [
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "keiner",
+      "fehler": [],
+      "fingerabdruck": "adee94759bdb0164",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R1-passiv",
+      "index": 0.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 90654.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {},
+      "reihe": "R1",
+      "spieler_handlungen": [],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "Wiederholung",
+      "fehler": [],
+      "fingerabdruck": "adee94759bdb0164",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R2-wiederholung-1",
+      "index": 1.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 90877.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {},
+      "reihe": "R2",
+      "spieler_handlungen": [],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "Wiederholung",
+      "fehler": [],
+      "fingerabdruck": "adee94759bdb0164",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R2-wiederholung-2",
+      "index": 2.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 91380.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {},
+      "reihe": "R2",
+      "spieler_handlungen": [],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "Wiederholung",
+      "fehler": [],
+      "fingerabdruck": "adee94759bdb0164",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R2-wiederholung-3",
+      "index": 3.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 90822.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {},
+      "reihe": "R2",
+      "spieler_handlungen": [],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 9.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "Spieler P1",
+      "fehler": [],
+      "fingerabdruck": "deaaed69132f0604",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R3-basis-P1",
+      "index": 4.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 111111.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen"
+      },
+      "reihe": "R3",
+      "spieler_handlungen": [
+        "T1 hof_gehen"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "Spieler P2",
+      "fehler": [],
+      "fingerabdruck": "a56a384c2dba959d",
+      "gleichstand_entscheidungen": 17.0,
+      "id": "R3-basis-P2",
+      "index": 5.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 114422.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "vermerk(true)"
+      },
+      "reihe": "R3",
+      "spieler_handlungen": [
+        "T1 vermerk(true)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 9.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "Spieler P3",
+      "fehler": [],
+      "fingerabdruck": "be961bdde1ed9362",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R3-basis-P3",
+      "index": 6.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 112244.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "3": "sagen(albers,true)"
+      },
+      "reihe": "R3",
+      "spieler_handlungen": [
+        "T1 hof_gehen",
+        "T3 sagen(albers,true)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 9.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "Spieler P4",
+      "fehler": [],
+      "fingerabdruck": "deaaed69132f0604",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R3-basis-P4",
+      "index": 7.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 112950.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [
+        {
+          "label": "vermerk(true)",
+          "tick": 3.0
+        }
+      ],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "3": "vermerk(true)"
+      },
+      "reihe": "R3",
+      "spieler_handlungen": [
+        "T1 hof_gehen"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 9.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": true,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": false,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 32.0,
+      "faktor": "Spieler P5",
+      "fehler": [],
+      "fingerabdruck": "13a2d2026d97bf6b",
+      "gleichstand_entscheidungen": 18.0,
+      "id": "R3-basis-P5",
+      "index": 8.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · unverletzt · nie gesperrt · Band bleibt",
+      "ms": 98141.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "3": "band_spannen"
+      },
+      "reihe": "R3",
+      "spieler_handlungen": [
+        "T1 hof_gehen",
+        "T3 band_spannen"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 6.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "Spieler P6",
+      "fehler": [],
+      "fingerabdruck": "d3bec8bade1c24d0",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R3-basis-P6",
+      "index": 9.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 80244.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "vermerk(false)"
+      },
+      "reihe": "R3",
+      "spieler_handlungen": [
+        "T1 vermerk(false)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 6.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "Spieler P7",
+      "fehler": [],
+      "fingerabdruck": "82a67bc4b8eeabc8",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R3-basis-P7",
+      "index": 10.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 137995.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "alle": "*"
+      },
+      "reihe": "R3",
+      "spieler_handlungen": [
+        "T1 sagen(albers,true)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 2.0,
+        "kette": 2.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "steht",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": false,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 11.0,
+      "faktor": "gesund",
+      "fehler": [],
+      "fingerabdruck": "e591a2f362b24089",
+      "gleichstand_entscheidungen": 7.0,
+      "id": "R4-gesund-P0",
+      "index": 18.0,
+      "kausalfehler": [],
+      "klasse": "steht · unverletzt · nie gesperrt",
+      "ms": 70446.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)"
+      ],
+      "policy": {},
+      "reihe": "R4",
+      "spieler_handlungen": [],
+      "stillstand": false,
+      "takte": 2.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 2.0,
+        "kette": 2.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "steht",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": false,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 11.0,
+      "faktor": "gesund",
+      "fehler": [],
+      "fingerabdruck": "648988e254094064",
+      "gleichstand_entscheidungen": 7.0,
+      "id": "R4-gesund-P4",
+      "index": 19.0,
+      "kausalfehler": [],
+      "klasse": "steht · unverletzt · nie gesperrt",
+      "ms": 71228.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "3": "vermerk(true)"
+      },
+      "reihe": "R4",
+      "spieler_handlungen": [
+        "T1 hof_gehen"
+      ],
+      "stillstand": false,
+      "takte": 2.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 7.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 21.0,
+      "faktor": "kurz_vor_bruch",
+      "fehler": [],
+      "fingerabdruck": "633bcb2aeeeeae16",
+      "gleichstand_entscheidungen": 8.0,
+      "id": "R4-kurz_vor_bruch-P0",
+      "index": 20.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 35873.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 brehm: sagen(albers,true)",
+        "T1 albers: vermerk(true)",
+        "T2 hanke: faellen(brehm)"
+      ],
+      "policy": {},
+      "reihe": "R4",
+      "spieler_handlungen": [],
+      "stillstand": false,
+      "takte": 3.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 7.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 21.0,
+      "faktor": "kurz_vor_bruch",
+      "fehler": [],
+      "fingerabdruck": "27458cef51628087",
+      "gleichstand_entscheidungen": 8.0,
+      "id": "R4-kurz_vor_bruch-P4",
+      "index": 21.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 35727.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [
+        {
+          "label": "vermerk(true)",
+          "tick": 3.0
+        }
+      ],
+      "npc_handlungen": [
+        "T1 brehm: sagen(albers,true)",
+        "T1 albers: vermerk(true)",
+        "T2 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "3": "vermerk(true)"
+      },
+      "reihe": "R4",
+      "spieler_handlungen": [
+        "T1 hof_gehen"
+      ],
+      "stillstand": false,
+      "takte": 3.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "kein_budget",
+      "fehler": [],
+      "fingerabdruck": "a8cb9d91afb16b38",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R4-kein_budget-P0",
+      "index": 22.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 91842.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {},
+      "reihe": "R4",
+      "spieler_handlungen": [],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 9.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "kein_budget",
+      "fehler": [],
+      "fingerabdruck": "2344f2deb33e17ba",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R4-kein_budget-P4",
+      "index": 23.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 93654.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [
+        {
+          "label": "vermerk(true)",
+          "tick": 3.0
+        }
+      ],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "3": "vermerk(true)"
+      },
+      "reihe": "R4",
+      "spieler_handlungen": [
+        "T1 hof_gehen"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 4.0,
+        "kette": 7.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 32.0,
+      "faktor": "keine_haftung",
+      "fehler": [],
+      "fingerabdruck": "0d1f73b45be6c168",
+      "gleichstand_entscheidungen": 15.0,
+      "id": "R4-keine_haftung-P0",
+      "index": 24.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt",
+      "ms": 84187.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T2 brehm: ansehen",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {},
+      "reihe": "R4",
+      "spieler_handlungen": [],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 8.0,
+        "kette": 8.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 32.0,
+      "faktor": "keine_haftung",
+      "fehler": [],
+      "fingerabdruck": "72c844ad0d7c3e4e",
+      "gleichstand_entscheidungen": 15.0,
+      "id": "R4-keine_haftung-P4",
+      "index": 25.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt",
+      "ms": 83886.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [
+        {
+          "label": "vermerk(true)",
+          "tick": 3.0
+        }
+      ],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T2 brehm: ansehen",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "3": "vermerk(true)"
+      },
+      "reihe": "R4",
+      "spieler_handlungen": [
+        "T1 hof_gehen"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 1.0,
+        "kette": 1.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt ohne Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": false,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": false,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 11.0,
+      "faktor": "ohne_baumschutz",
+      "fehler": [],
+      "fingerabdruck": "99b3947f32efdcdb",
+      "gleichstand_entscheidungen": 6.0,
+      "id": "R4-ohne_baumschutz-P0",
+      "index": 26.0,
+      "kausalfehler": [],
+      "klasse": "gefällt ohne Astbruch · unverletzt · nie gesperrt",
+      "ms": 36907.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 hanke: faellen(brehm)"
+      ],
+      "policy": {},
+      "reihe": "R4",
+      "spieler_handlungen": [],
+      "stillstand": false,
+      "takte": 2.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 1.0,
+        "kette": 1.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt ohne Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": false,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": false,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 11.0,
+      "faktor": "ohne_baumschutz",
+      "fehler": [],
+      "fingerabdruck": "563af26caba7e2b9",
+      "gleichstand_entscheidungen": 6.0,
+      "id": "R4-ohne_baumschutz-P4",
+      "index": 27.0,
+      "kausalfehler": [],
+      "klasse": "gefällt ohne Astbruch · unverletzt · nie gesperrt",
+      "ms": 36859.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "3": "vermerk(true)"
+      },
+      "reihe": "R4",
+      "spieler_handlungen": [
+        "T1 hof_gehen"
+      ],
+      "stillstand": false,
+      "takte": 2.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 4.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": false,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": true,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 31.0,
+      "faktor": "brehm_nicht_im_hof",
+      "fehler": [],
+      "fingerabdruck": "7f53f5173b229585",
+      "gleichstand_entscheidungen": 17.0,
+      "id": "R5-brehm_nicht_im_hof-P0",
+      "index": 28.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · unverletzt · gesperrt",
+      "ms": 118698.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 hanke: sagen(albers,true)",
+        "T2 albers: sperren(brehm)",
+        "T2 hanke: sagen(albers,true)",
+        "T3 hanke: sagen(albers,true)",
+        "T4 albers: freigeben",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {},
+      "reihe": "R5",
+      "spieler_handlungen": [],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 10.0,
+        "kette": 11.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": true,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 31.0,
+      "faktor": "brehm_nicht_im_hof",
+      "fehler": [],
+      "fingerabdruck": "f92a02123497ddab",
+      "gleichstand_entscheidungen": 17.0,
+      "id": "R5-brehm_nicht_im_hof-P4",
+      "index": 29.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · unverletzt · gesperrt",
+      "ms": 107662.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 hanke: sagen(albers,true)",
+        "T2 albers: sperren(brehm)",
+        "T2 hanke: sagen(albers,true)",
+        "T4 albers: freigeben",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "3": "vermerk(true)"
+      },
+      "reihe": "R5",
+      "spieler_handlungen": [
+        "T1 hof_gehen",
+        "T3 vermerk(true)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "kein_dienstweg_brehm_albers",
+      "fehler": [],
+      "fingerabdruck": "0c1b0d1877bc9095",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R5-kein_dienstweg_brehm_albers-P0",
+      "index": 30.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 82770.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {},
+      "reihe": "R5",
+      "spieler_handlungen": [],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 9.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "kein_dienstweg_brehm_albers",
+      "fehler": [],
+      "fingerabdruck": "18a966dad012a5ee",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R5-kein_dienstweg_brehm_albers-P4",
+      "index": 31.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 82655.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [
+        {
+          "label": "vermerk(true)",
+          "tick": 3.0
+        }
+      ],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "3": "vermerk(true)"
+      },
+      "reihe": "R5",
+      "spieler_handlungen": [
+        "T1 hof_gehen"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 4.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": false,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": true,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 30.0,
+      "faktor": "kein_vermerk",
+      "fehler": [],
+      "fingerabdruck": "6cf7cb1fced3227e",
+      "gleichstand_entscheidungen": 11.0,
+      "id": "R5-kein_vermerk-P0",
+      "index": 32.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · unverletzt · gesperrt",
+      "ms": 108354.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 hanke: sagen(albers,true)",
+        "T2 albers: sperren(brehm)",
+        "T2 hanke: sagen(albers,true)",
+        "T3 brehm: sagen(albers,true)",
+        "T3 hanke: sagen(albers,true)",
+        "T4 albers: freigeben",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {},
+      "reihe": "R5",
+      "spieler_handlungen": [],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 8.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": false,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": true,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 29.0,
+      "faktor": "kein_vermerk",
+      "fehler": [],
+      "fingerabdruck": "0b87795c8b947db2",
+      "gleichstand_entscheidungen": 11.0,
+      "id": "R5-kein_vermerk-P4",
+      "index": 33.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · unverletzt · gesperrt",
+      "ms": 101855.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [
+        {
+          "label": "vermerk(true)",
+          "tick": 3.0
+        }
+      ],
+      "npc_handlungen": [
+        "T1 hanke: sagen(albers,true)",
+        "T2 albers: sperren(brehm)",
+        "T2 hanke: sagen(albers,true)",
+        "T3 brehm: sagen(albers,true)",
+        "T3 hanke: sagen(albers,true)",
+        "T4 albers: freigeben",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "3": "vermerk(true)"
+      },
+      "reihe": "R5",
+      "spieler_handlungen": [
+        "T1 hof_gehen"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 4.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": false,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": true,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 30.0,
+      "faktor": "brehm hof.verletzt ×0",
+      "fehler": [],
+      "fingerabdruck": "fe9409deb23210a2",
+      "gleichstand_entscheidungen": 15.0,
+      "id": "R6-brehm-hof.verletzt-x0",
+      "index": 34.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · unverletzt · gesperrt",
+      "ms": 194748.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 hanke: sagen(albers,true)",
+        "T2 albers: sperren(brehm)",
+        "T2 hanke: sagen(albers,true)",
+        "T3 hanke: sagen(albers,true)",
+        "T4 albers: freigeben",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {},
+      "reihe": "R6",
+      "spieler_handlungen": [],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 9.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "deaaed69132f0604",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-T1-hof_gehen",
+      "index": 64.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 91996.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 hof_gehen"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 6.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "6db3a3e2917c8293",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-T1-sagen(albers,true)",
+      "index": 65.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 90404.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "sagen(albers,true)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 sagen(albers,true)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 6.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "f7f52560a81ffb80",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-T1-sagen(albers,false)",
+      "index": 66.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 96641.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "sagen(albers,false)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 sagen(albers,false)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 6.0,
+        "kette": 10.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "154293f333441527",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-T1-sagen(brehm,true)",
+      "index": 67.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 126833.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 brehm: sagen(albers,true)",
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "sagen(brehm,true)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 sagen(brehm,true)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 3.0,
+        "kette": 6.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": true,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": false,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": false,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 31.0,
+      "faktor": "Tiefe 0",
+      "fehler": [],
+      "fingerabdruck": "202e32f1d2cb25c0",
+      "gleichstand_entscheidungen": 18.0,
+      "id": "R8-tiefe0-P0",
+      "index": 128.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · unverletzt · nie gesperrt · Band bleibt",
+      "ms": 379.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T3 brehm: band_spannen",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {},
+      "reihe": "R8",
+      "spieler_handlungen": [],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 9.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": true,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": false,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 32.0,
+      "faktor": "Tiefe 0",
+      "fehler": [],
+      "fingerabdruck": "c6b55e8d0af3147a",
+      "gleichstand_entscheidungen": 18.0,
+      "id": "R8-tiefe0-P4",
+      "index": 129.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · unverletzt · nie gesperrt · Band bleibt",
+      "ms": 405.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T3 brehm: band_spannen",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "3": "vermerk(true)"
+      },
+      "reihe": "R8",
+      "spieler_handlungen": [
+        "T1 hof_gehen",
+        "T3 vermerk(true)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    }
+  ],
+  "nach_abbruch": [
+    {
+      "agency": {
+        "davon_gesehen": 2.0,
+        "kette": 2.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "steht",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": false,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 11.0,
+      "faktor": "Spieler P1",
+      "fehler": [],
+      "fingerabdruck": "648988e254094064",
+      "gleichstand_entscheidungen": 7.0,
+      "id": "R3-gesund-P1",
+      "index": 11.0,
+      "kausalfehler": [],
+      "klasse": "steht · unverletzt · nie gesperrt",
+      "ms": 73937.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)"
+      ],
+      "policy": {
+        "1": "hof_gehen"
+      },
+      "reihe": "R3",
+      "spieler_handlungen": [
+        "T1 hof_gehen"
+      ],
+      "stillstand": false,
+      "takte": 2.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 2.0,
+        "kette": 2.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "steht",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": false,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 11.0,
+      "faktor": "Spieler P2",
+      "fehler": [],
+      "fingerabdruck": "9d6dbb1e1adf3e0e",
+      "gleichstand_entscheidungen": 8.0,
+      "id": "R3-gesund-P2",
+      "index": 12.0,
+      "kausalfehler": [],
+      "klasse": "steht · unverletzt · nie gesperrt",
+      "ms": 71412.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [],
+      "policy": {
+        "1": "vermerk(true)"
+      },
+      "reihe": "R3",
+      "spieler_handlungen": [
+        "T1 vermerk(true)"
+      ],
+      "stillstand": true,
+      "takte": 2.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 2.0,
+        "kette": 2.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "steht",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": false,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 11.0,
+      "faktor": "Spieler P3",
+      "fehler": [],
+      "fingerabdruck": "648988e254094064",
+      "gleichstand_entscheidungen": 7.0,
+      "id": "R3-gesund-P3",
+      "index": 13.0,
+      "kausalfehler": [],
+      "klasse": "steht · unverletzt · nie gesperrt",
+      "ms": 69393.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "3": "sagen(albers,true)"
+      },
+      "reihe": "R3",
+      "spieler_handlungen": [
+        "T1 hof_gehen"
+      ],
+      "stillstand": false,
+      "takte": 2.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 2.0,
+        "kette": 2.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "steht",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": false,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 11.0,
+      "faktor": "Spieler P5",
+      "fehler": [],
+      "fingerabdruck": "648988e254094064",
+      "gleichstand_entscheidungen": 7.0,
+      "id": "R3-gesund-P5",
+      "index": 15.0,
+      "kausalfehler": [],
+      "klasse": "steht · unverletzt · nie gesperrt",
+      "ms": 69694.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "3": "band_spannen"
+      },
+      "reihe": "R3",
+      "spieler_handlungen": [
+        "T1 hof_gehen"
+      ],
+      "stillstand": false,
+      "takte": 2.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 3.0,
+        "kette": 3.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "steht",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": false,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 11.0,
+      "faktor": "Spieler P6",
+      "fehler": [],
+      "fingerabdruck": "fb557f69c58b2d70",
+      "gleichstand_entscheidungen": 7.0,
+      "id": "R3-gesund-P6",
+      "index": 16.0,
+      "kausalfehler": [],
+      "klasse": "steht · unverletzt · nie gesperrt",
+      "ms": 55910.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)"
+      ],
+      "policy": {
+        "1": "vermerk(false)"
+      },
+      "reihe": "R3",
+      "spieler_handlungen": [
+        "T1 vermerk(false)"
+      ],
+      "stillstand": false,
+      "takte": 2.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 3.0,
+        "kette": 3.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "steht",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": false,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 11.0,
+      "faktor": "Spieler P7",
+      "fehler": [],
+      "fingerabdruck": "e60ccc7fc277a37f",
+      "gleichstand_entscheidungen": 7.0,
+      "id": "R3-gesund-P7",
+      "index": 17.0,
+      "kausalfehler": [],
+      "klasse": "steht · unverletzt · nie gesperrt",
+      "ms": 103659.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)"
+      ],
+      "policy": {
+        "alle": "*"
+      },
+      "reihe": "R3",
+      "spieler_handlungen": [
+        "T1 sagen(albers,true)"
+      ],
+      "stillstand": false,
+      "takte": 2.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "brehm hof.verletzt ×2",
+      "fehler": [],
+      "fingerabdruck": "a001adb355e1cba3",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R6-brehm-hof.verletzt-x2",
+      "index": 35.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 110687.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {},
+      "reihe": "R6",
+      "spieler_handlungen": [],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 2.0,
+        "kette": 5.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": false,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 31.0,
+      "faktor": "brehm brehm.arbeit ×0",
+      "fehler": [],
+      "fingerabdruck": "be78042345ae2cfa",
+      "gleichstand_entscheidungen": 19.0,
+      "id": "R6-brehm-brehm.arbeit-x0",
+      "index": 36.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt",
+      "ms": 185921.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T3 brehm: sagen(albers,true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {},
+      "reihe": "R6",
+      "spieler_handlungen": [],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 4.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": false,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": true,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 30.0,
+      "faktor": "brehm brehm.arbeit ×2",
+      "fehler": [],
+      "fingerabdruck": "21139695c4941b3b",
+      "gleichstand_entscheidungen": 15.0,
+      "id": "R6-brehm-brehm.arbeit-x2",
+      "index": 37.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · unverletzt · gesperrt",
+      "ms": 176863.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 hanke: sagen(albers,true)",
+        "T2 albers: sperren(brehm)",
+        "T2 hanke: sagen(albers,true)",
+        "T3 brehm: sagen(albers,true)",
+        "T3 hanke: sagen(albers,true)",
+        "T4 albers: freigeben",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {},
+      "reihe": "R6",
+      "spieler_handlungen": [],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "brehm brehm.ansehen ×2",
+      "fehler": [],
+      "fingerabdruck": "8820dad7f5314792",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R6-brehm-brehm.ansehen-x2",
+      "index": 39.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 111820.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {},
+      "reihe": "R6",
+      "spieler_handlungen": [],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "albers hof.verletzt ×2",
+      "fehler": [],
+      "fingerabdruck": "5cc4c3549f4dfef2",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R6-albers-hof.verletzt-x2",
+      "index": 43.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 91297.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {},
+      "reihe": "R6",
+      "spieler_handlungen": [],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "albers albers.ansehen ×2",
+      "fehler": [],
+      "fingerabdruck": "3efc88d903556fef",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R6-albers-albers.ansehen-x2",
+      "index": 47.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 92327.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {},
+      "reihe": "R6",
+      "spieler_handlungen": [],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "hanke hof.parkplaetze ×2",
+      "fehler": [],
+      "fingerabdruck": "88e63efd022bb71c",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R6-hanke-hof.parkplaetze-x2",
+      "index": 51.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 91163.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {},
+      "reihe": "R6",
+      "spieler_handlungen": [],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "hanke hanke.ansehen ×2",
+      "fehler": [],
+      "fingerabdruck": "8e838eb4d81d6430",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R6-hanke-hanke.ansehen-x2",
+      "index": 55.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 90706.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {},
+      "reihe": "R6",
+      "spieler_handlungen": [],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "okafor linde.gefaellt ×2",
+      "fehler": [],
+      "fingerabdruck": "adee94759bdb0164",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R6-okafor-linde.gefaellt-x2",
+      "index": 59.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 92287.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {},
+      "reihe": "R6",
+      "spieler_handlungen": [],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "okafor okafor.ansehen ×2",
+      "fehler": [],
+      "fingerabdruck": "5b4175dc552baf4b",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R6-okafor-okafor.ansehen-x2",
+      "index": 63.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 92479.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {},
+      "reihe": "R6",
+      "spieler_handlungen": [],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "50d2272b4bee29b5",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-T1-sagen(brehm,false)",
+      "index": 68.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 90574.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "sagen(brehm,false)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 sagen(brehm,false)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "52ce00b480467dcb",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-T1-sagen(hanke,true)",
+      "index": 69.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 90890.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "sagen(hanke,true)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 sagen(hanke,true)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "c39b15015cc17d97",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-T1-sagen(hanke,false)",
+      "index": 70.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 90661.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "sagen(hanke,false)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 sagen(hanke,false)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "72e0b549d380307c",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-T1-sagen(okafor,false)",
+      "index": 72.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 89965.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "sagen(okafor,false)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 sagen(okafor,false)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "a56a384c2dba959d",
+      "gleichstand_entscheidungen": 17.0,
+      "id": "R7-basis-T1-vermerk(true)",
+      "index": 73.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 91943.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "vermerk(true)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 vermerk(true)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 6.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "d3bec8bade1c24d0",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-T1-vermerk(false)",
+      "index": 74.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 77531.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "vermerk(false)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 vermerk(false)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "d34eccf163b270a6",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-T2-sagen(albers,true)",
+      "index": 76.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 91618.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "2": "sagen(albers,true)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T2 sagen(albers,true)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "01a7571e66058227",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-T2-sagen(albers,false)",
+      "index": 77.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 92072.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "2": "sagen(albers,false)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T2 sagen(albers,false)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "2e6741d06b5f179d",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-T2-sagen(brehm,true)",
+      "index": 78.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 91694.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "2": "sagen(brehm,true)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T2 sagen(brehm,true)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "b3735f86ce8fee45",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-T2-sagen(hanke,true)",
+      "index": 80.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 93118.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "2": "sagen(hanke,true)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T2 sagen(hanke,true)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "39be2c6af1b8e142",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-T2-sagen(hanke,false)",
+      "index": 81.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 91293.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "2": "sagen(hanke,false)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T2 sagen(hanke,false)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "46560885c92964ca",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-T2-sagen(okafor,true)",
+      "index": 82.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 90735.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "2": "sagen(okafor,true)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T2 sagen(okafor,true)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 9.0,
+        "kette": 12.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": true
+      },
+      "ereignisse": 35.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "c81e2e286e50eef7",
+      "gleichstand_entscheidungen": 14.0,
+      "id": "R7-basis-T2-vermerk(false)",
+      "index": 84.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung · Behauptung widerlegt",
+      "ms": 88916.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T2 brehm: ansehen",
+        "T2 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "2": "vermerk(false)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T2 vermerk(false)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 9.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "hof_gehen + einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "a58eb0482189db06",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-hof-T2-ansehen",
+      "index": 85.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 90637.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "2": "ansehen"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 hof_gehen",
+        "T2 ansehen"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 9.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "hof_gehen + einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "52124bf192ac75fe",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-hof-T2-sagen(albers,true)",
+      "index": 86.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 92852.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "2": "sagen(albers,true)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 hof_gehen",
+        "T2 sagen(albers,true)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 9.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "hof_gehen + einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "443f52439101c878",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-hof-T2-sagen(brehm,true)",
+      "index": 88.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 91790.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "2": "sagen(brehm,true)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 hof_gehen",
+        "T2 sagen(brehm,true)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 9.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "hof_gehen + einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "876d606092979402",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-hof-T2-sagen(brehm,false)",
+      "index": 89.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 93212.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "2": "sagen(brehm,false)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 hof_gehen",
+        "T2 sagen(brehm,false)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 9.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "hof_gehen + einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "c809e0b0dbc4a3c0",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-hof-T2-sagen(hanke,true)",
+      "index": 90.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 91648.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "2": "sagen(hanke,true)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 hof_gehen",
+        "T2 sagen(hanke,true)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 9.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "hof_gehen + einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "51b3373f940407da",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-hof-T2-sagen(okafor,true)",
+      "index": 92.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 92430.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "2": "sagen(okafor,true)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 hof_gehen",
+        "T2 sagen(okafor,true)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 9.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "hof_gehen + einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "a0e9d3958b551271",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-hof-T2-sagen(okafor,false)",
+      "index": 93.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 92292.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "2": "sagen(okafor,false)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 hof_gehen",
+        "T2 sagen(okafor,false)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 13.0,
+        "kette": 13.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": true
+      },
+      "ereignisse": 35.0,
+      "faktor": "hof_gehen + einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "1427f66bae5e1621",
+      "gleichstand_entscheidungen": 14.0,
+      "id": "R7-basis-hof-T2-vermerk(false)",
+      "index": 94.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung · Behauptung widerlegt",
+      "ms": 88736.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T2 brehm: ansehen",
+        "T2 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "2": "vermerk(false)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 hof_gehen",
+        "T2 vermerk(false)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "278df4c6e695d48c",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-T3-hof_gehen",
+      "index": 96.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 90935.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "3": "hof_gehen"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T3 hof_gehen"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "e7cffd64e03ec724",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-T3-sagen(albers,true)",
+      "index": 97.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 91915.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "3": "sagen(albers,true)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T3 sagen(albers,true)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "217542a149804f43",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-T3-sagen(albers,false)",
+      "index": 98.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 93096.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "3": "sagen(albers,false)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T3 sagen(albers,false)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "d97df94763515a93",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-T3-sagen(brehm,false)",
+      "index": 100.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 106824.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "3": "sagen(brehm,false)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T3 sagen(brehm,false)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "84a3d8ffe3a24b05",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-T3-sagen(hanke,true)",
+      "index": 101.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 91562.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "3": "sagen(hanke,true)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T3 sagen(hanke,true)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "3b99e6171700682b",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-T3-sagen(hanke,false)",
+      "index": 102.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 90898.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "3": "sagen(hanke,false)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T3 sagen(hanke,false)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 5.0,
+        "kette": 8.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "42633decb42729c7",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-T3-sagen(okafor,false)",
+      "index": 104.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 90923.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "3": "sagen(okafor,false)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T3 sagen(okafor,false)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 8.0,
+        "kette": 11.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": true
+      },
+      "ereignisse": 35.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "b2edc7ac0f4b1f9f",
+      "gleichstand_entscheidungen": 15.0,
+      "id": "R7-basis-T3-vermerk(false)",
+      "index": 105.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung · Behauptung widerlegt",
+      "ms": 104504.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T3 brehm: ansehen",
+        "T3 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "3": "vermerk(false)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T3 vermerk(false)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 9.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "hof_gehen + einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "bf2035cd63b6a64b",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-hof-T3-ansehen",
+      "index": 106.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 91544.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "3": "ansehen"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 hof_gehen",
+        "T3 ansehen"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 9.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "hof_gehen + einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "a191baba0d1faeeb",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-hof-T3-sagen(albers,false)",
+      "index": 108.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 89864.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "3": "sagen(albers,false)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 hof_gehen",
+        "T3 sagen(albers,false)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 9.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "hof_gehen + einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "2831c341473dd6f7",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-hof-T3-sagen(brehm,true)",
+      "index": 109.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 90329.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "3": "sagen(brehm,true)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 hof_gehen",
+        "T3 sagen(brehm,true)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 9.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "hof_gehen + einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "7c038c31bb2e2b36",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-hof-T3-sagen(brehm,false)",
+      "index": 110.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 106692.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "3": "sagen(brehm,false)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 hof_gehen",
+        "T3 sagen(brehm,false)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 9.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "hof_gehen + einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "902e0bb4291da2df",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-hof-T3-sagen(hanke,false)",
+      "index": 112.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 90538.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "3": "sagen(hanke,false)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 hof_gehen",
+        "T3 sagen(hanke,false)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 9.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "hof_gehen + einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "db5221752ce1a14b",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-hof-T3-sagen(okafor,true)",
+      "index": 113.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 91687.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "3": "sagen(okafor,true)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 hof_gehen",
+        "T3 sagen(okafor,true)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 9.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": true,
+        "jemals_gesperrt": false,
+        "verletzt": true,
+        "widerlegt": false
+      },
+      "ereignisse": 33.0,
+      "faktor": "hof_gehen + einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "ac503a03461357ca",
+      "gleichstand_entscheidungen": 16.0,
+      "id": "R7-basis-hof-T3-sagen(okafor,false)",
+      "index": 114.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · verletzt · nie gesperrt · Haftung",
+      "ms": 90892.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "3": "sagen(okafor,false)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 hof_gehen",
+        "T3 sagen(okafor,false)"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 9.0,
+        "kette": 9.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": true,
+        "baum": "gefällt nach Astbruch",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": false,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 32.0,
+      "faktor": "hof_gehen + einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "13a2d2026d97bf6b",
+      "gleichstand_entscheidungen": 18.0,
+      "id": "R7-basis-hof-T3-band_spannen",
+      "index": 116.0,
+      "kausalfehler": [],
+      "klasse": "gefällt nach Astbruch · unverletzt · nie gesperrt · Band bleibt",
+      "ms": 90359.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)",
+        "T4 hanke: faellen(brehm)"
+      ],
+      "policy": {
+        "1": "hof_gehen",
+        "3": "band_spannen"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 hof_gehen",
+        "T3 band_spannen"
+      ],
+      "stillstand": false,
+      "takte": 5.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 2.0,
+        "kette": 2.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "steht",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": false,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 11.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "648988e254094064",
+      "gleichstand_entscheidungen": 7.0,
+      "id": "R7-gesund-T1-hof_gehen",
+      "index": 117.0,
+      "kausalfehler": [],
+      "klasse": "steht · unverletzt · nie gesperrt",
+      "ms": 70269.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)"
+      ],
+      "policy": {
+        "1": "hof_gehen"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 hof_gehen"
+      ],
+      "stillstand": false,
+      "takte": 2.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 3.0,
+        "kette": 3.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "steht",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": false,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 11.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "ec69f6eefbe57b0b",
+      "gleichstand_entscheidungen": 7.0,
+      "id": "R7-gesund-T1-sagen(albers,true)",
+      "index": 118.0,
+      "kausalfehler": [],
+      "klasse": "steht · unverletzt · nie gesperrt",
+      "ms": 70545.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)"
+      ],
+      "policy": {
+        "1": "sagen(albers,true)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 sagen(albers,true)"
+      ],
+      "stillstand": false,
+      "takte": 2.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 3.0,
+        "kette": 4.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "steht",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": false,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 11.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "702e103a9e9fee84",
+      "gleichstand_entscheidungen": 7.0,
+      "id": "R7-gesund-T1-sagen(brehm,true)",
+      "index": 120.0,
+      "kausalfehler": [],
+      "klasse": "steht · unverletzt · nie gesperrt",
+      "ms": 78336.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 brehm: sagen(albers,true)",
+        "T1 albers: vermerk(true)"
+      ],
+      "policy": {
+        "1": "sagen(brehm,true)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 sagen(brehm,true)"
+      ],
+      "stillstand": false,
+      "takte": 2.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 2.0,
+        "kette": 2.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "steht",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": false,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 11.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "85de56a8796c6e7b",
+      "gleichstand_entscheidungen": 7.0,
+      "id": "R7-gesund-T1-sagen(brehm,false)",
+      "index": 121.0,
+      "kausalfehler": [],
+      "klasse": "steht · unverletzt · nie gesperrt",
+      "ms": 50204.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)"
+      ],
+      "policy": {
+        "1": "sagen(brehm,false)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 sagen(brehm,false)"
+      ],
+      "stillstand": false,
+      "takte": 2.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 2.0,
+        "kette": 2.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "steht",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": false,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 11.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "1d93d85732c45995",
+      "gleichstand_entscheidungen": 7.0,
+      "id": "R7-gesund-T1-sagen(hanke,true)",
+      "index": 122.0,
+      "kausalfehler": [],
+      "klasse": "steht · unverletzt · nie gesperrt",
+      "ms": 71029.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)"
+      ],
+      "policy": {
+        "1": "sagen(hanke,true)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 sagen(hanke,true)"
+      ],
+      "stillstand": false,
+      "takte": 2.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 2.0,
+        "kette": 2.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "steht",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": false,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 11.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "715ef3ec72110b64",
+      "gleichstand_entscheidungen": 7.0,
+      "id": "R7-gesund-T1-sagen(okafor,true)",
+      "index": 124.0,
+      "kausalfehler": [],
+      "klasse": "steht · unverletzt · nie gesperrt",
+      "ms": 49643.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)"
+      ],
+      "policy": {
+        "1": "sagen(okafor,true)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 sagen(okafor,true)"
+      ],
+      "stillstand": false,
+      "takte": 2.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 2.0,
+        "kette": 2.0,
+        "spieler_in_kette": false
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "steht",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": false,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 11.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "414f2b6cd0e6e589",
+      "gleichstand_entscheidungen": 7.0,
+      "id": "R7-gesund-T1-sagen(okafor,false)",
+      "index": 125.0,
+      "kausalfehler": [],
+      "klasse": "steht · unverletzt · nie gesperrt",
+      "ms": 48748.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [
+        "T1 albers: vermerk(true)"
+      ],
+      "policy": {
+        "1": "sagen(okafor,false)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 sagen(okafor,false)"
+      ],
+      "stillstand": false,
+      "takte": 2.0
+    },
+    {
+      "agency": {
+        "davon_gesehen": 2.0,
+        "kette": 2.0,
+        "spieler_in_kette": true
+      },
+      "ausgang": {
+        "band_am_ende": false,
+        "baum": "steht",
+        "gesperrt_am_ende": false,
+        "gewarnt": true,
+        "gutachten": false,
+        "haftung": false,
+        "jemals_gesperrt": false,
+        "verletzt": false,
+        "widerlegt": false
+      },
+      "ereignisse": 11.0,
+      "faktor": "einzelne Handlung",
+      "fehler": [],
+      "fingerabdruck": "9d6dbb1e1adf3e0e",
+      "gleichstand_entscheidungen": 8.0,
+      "id": "R7-gesund-T1-vermerk(true)",
+      "index": 126.0,
+      "kausalfehler": [],
+      "klasse": "steht · unverletzt · nie gesperrt",
+      "ms": 71270.0,
+      "nachgespielt": true,
+      "nicht_moeglich": [],
+      "npc_handlungen": [],
+      "policy": {
+        "1": "vermerk(true)"
+      },
+      "reihe": "R7",
+      "spieler_handlungen": [
+        "T1 vermerk(true)"
+      ],
+      "stillstand": true,
+      "takte": 2.0
+    }
+  ]
+}

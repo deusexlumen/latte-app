@@ -1,0 +1,11 @@
+{"id": "gb4_signal", "mechanismus": "Handlungen einer Behörde werden von Dritten als Beleg gelesen", "bezug": ["W1-08", "W2-01", "W2-02", "W2-03", "W2-04"],
+ "frage": "Kann eine Bank aus einer beobachteten Maßnahme der Aufsicht schließen, dass die Vorwürfe weniger wahrscheinlich zutreffen?",
+ "ticks": 2, "options": {"depth": 0, "stop_when_quiet": false},
+ "entities": {"aufsicht": {"type": "person"}, "bank": {"type": "person"}, "vorwurf": {"type": "sache", "attrs": {"zutreffend": true}}, "markt": {"type": "sache", "attrs": {"verbot": false}}},
+ "common": ["markt.verbot"], "priors": {"vorwurf.zutreffend": [[true, 0.4], [false, 0.6]]},
+ "beliefs": {"aufsicht": {"vorwurf.zutreffend": [[true, 0.1], [false, 0.9]]}},
+ "actors": {"aufsicht": {"interests": {}}, "bank": {"interests": {}}},
+ "rules": [{"id": "verbot", "when": ["<", ["bel", "aufsicht", "vorwurf", "zutreffend"], 0.5], "do": [{"set": ["markt", "verbot"], "to": true}], "visible": ["all"]}],
+ "checks": [
+  {"text": "Beobachtet: Die Bank sieht das Verbot (Weltwert), ihre Überzeugung über die Vorwürfe bleibt bei der Vorannahme 0,4. Ein Schluss von der Handlung auf die Überzeugung der Behörde oder auf den Sachverhalt ist nicht vorgesehen.", "expect": ["and", ["get", "markt", "verbot"], ["==", ["bel", "bank", "vorwurf", "zutreffend"], 0.4]]}]
+}

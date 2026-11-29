@@ -43,8 +43,15 @@ func test_scenario_separates_the_layers() -> void:
 	assert_eq(layers.keys(), ["welt", "institution", "handlung"], "drei Regelebenen")
 
 
-func test_driver_without_player_action_equals_the_kernel_for_everyone_else() -> void:
+## Schnelle Fassung (Tiefe 0, wie R8): Tiefe 1 braucht je Lauf 90 s und mehr (Auswertung, Laufzeit).
+func _fast() -> Dictionary:
 	var scn := _scn()
+	scn["options"]["depth"] = 0
+	return scn
+
+
+func test_driver_without_player_action_equals_the_kernel_for_everyone_else() -> void:
+	var scn := _fast()
 	var kernel := G.run(scn)
 	var driven := V.play(scn, "spieler", {})
 	var a := []
@@ -60,7 +67,7 @@ func test_driver_without_player_action_equals_the_kernel_for_everyone_else() -> 
 
 
 func test_player_run_is_reproducible_replayable_and_causal() -> void:
-	var scn := _scn()
+	var scn := _fast()
 	var policy := {"1": "hof_gehen", "3": "vermerk(true)"}
 	var a := V.play(scn, "spieler", policy)
 	var b := V.play(scn, "spieler", policy)
@@ -131,9 +138,11 @@ func test_stored_results_reproduce() -> void:
 	var scn := _scn()
 	var checked := 0
 	for r in stored["laeufe"]:
-		if not ["R1-passiv", "R3-basis-P4", "R3-gesund-P2"].has(str(r["id"])):
+		if not ["R8-tiefe0-P0", "R8-tiefe0-P4", "R4-kurz_vor_bruch-P0"].has(str(r["id"])):
 			continue
-		var s := G.variant(scn, "gesund" if str(r["id"]).contains("gesund") else "basis")
+		var s := G.variant(scn, "kurz_vor_bruch" if str(r["id"]).contains("kurz_vor_bruch") else "basis")
+		if str(r["id"]).begins_with("R8"):
+			s["options"]["depth"] = 0
 		var run := V.play(s, "spieler", r["policy"])
 		assert_eq(G.fingerprint(run["S"]).substr(0, 16), r["fingerabdruck"], "reproduziert: %s" % r["id"])
 		checked += 1

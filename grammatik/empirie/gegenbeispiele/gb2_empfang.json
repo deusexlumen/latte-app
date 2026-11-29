@@ -1,0 +1,129 @@
+{
+ "id": "gb2_empfang",
+ "mechanismus": "Verfügbar ≠ empfangen ≠ verarbeitet (Weiterleitung im Haus)",
+ "bezug": [
+  "M1-06"
+ ],
+ "frage": "Lässt sich darstellen, dass eine Information im Haus vorliegt, die Leitung sie aber nicht kennt?",
+ "ticks": 3,
+ "options": {
+  "depth": 0,
+  "stop_when_quiet": false
+ },
+ "entities": {
+  "referat": {
+   "type": "person"
+  },
+  "leitung": {
+   "type": "person",
+   "attrs": {
+    "nutzen": 0
+   }
+  },
+  "ladung": {
+   "type": "dokument",
+   "attrs": {
+    "eingegangen": false,
+    "termin": 6
+   }
+  }
+ },
+ "common": [
+  "ladung.eingegangen"
+ ],
+ "priors": {
+  "ladung.termin": [
+   [
+    6,
+    0.5
+   ],
+   [
+    9,
+    0.5
+   ]
+  ]
+ },
+ "actors": {
+  "referat": {
+   "interests": {}
+  },
+  "leitung": {
+   "interests": {
+    "leitung.nutzen": 1
+   }
+  }
+ },
+ "rules": [
+  {
+   "id": "eingang",
+   "every": "tick",
+   "when": [
+    "not",
+    [
+     "get",
+     "ladung",
+     "eingegangen"
+    ]
+   ],
+   "do": [
+    {
+     "set": [
+      "ladung",
+      "eingegangen"
+     ],
+     "to": true
+    }
+   ],
+   "visible": [
+    "referat"
+   ]
+  },
+  {
+   "id": "lesen",
+   "by": "?a",
+   "cost": 0.1,
+   "match": [
+    [
+     "is",
+     "?a",
+     "person"
+    ]
+   ],
+   "when": [
+    "get",
+    "ladung",
+    "eingegangen"
+   ],
+   "do": [
+    {
+     "learn": [
+      "ladung",
+      "termin"
+     ]
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "text": "Beobachtet: Das Dokument liegt vor (Welt), die Leitung kennt den Termin nicht (Überzeugung bleibt offen), weil Lesen für sie keinen Informationswert hat. Darstellbar mit vorhandenen Mitteln: Dokument als Entität, Lesen als Erkundung.",
+   "expect": [
+    "and",
+    [
+     "get",
+     "ladung",
+     "eingegangen"
+    ],
+    [
+     "==",
+     [
+      "happened",
+      "lesen",
+      "leitung"
+     ],
+     0
+    ]
+   ]
+  }
+ ]
+}
