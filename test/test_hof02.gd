@@ -18,7 +18,7 @@ const FROZEN := {
 	"res://grammatik/vorgang.gd": "7a4ff0a6fb0ca69e2fee9d74268d2d4e4c103c5c964fa0be59b6b9ee0b2c6e4f",
 	"res://grammatik/vorgaenge/hof02_linde.json": "6c215ae59d8f6abf070a43be3ac23af6fb3ec3e776640890e49f8e7c6a71bc10",
 	# Eingefroren 65df3b73…; Korrektur K1 vor jedem Ergebnis (Auswertung, Abschnitt Integrität):
-	"res://tools/hof02_reihen.gd": "9da17d8e3997cbad7f0b1692511fdfb7277cfd8951a20810fb4dd812d5e2149b",
+	"res://tools/hof02_reihen.gd": "d7e1cfab0440b2afd09ef721bdf4f0a0043901557451083d76495ee5a28a6ac3",
 }
 
 
