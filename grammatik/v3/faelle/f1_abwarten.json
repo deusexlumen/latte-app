@@ -1,0 +1,269 @@
+{
+ "id": "f1_abwarten",
+ "frage": "Wartet ein Akteur auf eine angekündigte Information, wenn sie den Wert der Entscheidung ändert?",
+ "ticks": 6,
+ "options": {
+  "depth": 0,
+  "stop_when_quiet": false
+ },
+ "entities": {
+  "a": {
+   "type": "person",
+   "attrs": {
+    "nutzen": 0
+   }
+  },
+  "recht": {
+   "type": "sache",
+   "attrs": {
+    "gilt": false
+   }
+  },
+  "vertrag": {
+   "type": "sache",
+   "attrs": {
+    "gebunden": false
+   }
+  },
+  "stelle": {
+   "type": "stelle",
+   "attrs": {
+    "entschieden": false
+   }
+  }
+ },
+ "common": [
+  "vertrag.gebunden",
+  "stelle.entschieden"
+ ],
+ "priors": {
+  "recht.gilt": [
+   [
+    true,
+    0.85
+   ],
+   [
+    false,
+    0.15
+   ]
+  ]
+ },
+ "actors": {
+  "a": {
+   "interests": {
+    "a.nutzen": 1
+   }
+  }
+ },
+ "rules": [
+  {
+   "id": "binden",
+   "by": "?a",
+   "match": [
+    [
+     "is",
+     "?a",
+     "person"
+    ]
+   ],
+   "when": [
+    "not",
+    [
+     "get",
+     "vertrag",
+     "gebunden"
+    ]
+   ],
+   "do": [
+    {
+     "set": [
+      "vertrag",
+      "gebunden"
+     ],
+     "to": true
+    }
+   ]
+  },
+  {
+   "id": "bekanntgabe",
+   "every": "tick",
+   "credibility": 1.0,
+   "when": [
+    "and",
+    [
+     ">=",
+     [
+      "tick"
+     ],
+     3
+    ],
+    [
+     "not",
+     [
+      "get",
+      "stelle",
+      "entschieden"
+     ]
+    ]
+   ],
+   "do": [
+    {
+     "set": [
+      "stelle",
+      "entschieden"
+     ],
+     "to": true
+    },
+    {
+     "publish": [
+      "recht",
+      "gilt"
+     ],
+     "value": [
+      "get",
+      "recht",
+      "gilt"
+     ]
+    }
+   ],
+   "visible": [
+    "all"
+   ]
+  },
+  {
+   "id": "folge",
+   "match": [
+    [
+     "is",
+     "?a",
+     "person"
+    ]
+   ],
+   "when": [
+    "and",
+    [
+     "get",
+     "stelle",
+     "entschieden"
+    ],
+    [
+     "get",
+     "vertrag",
+     "gebunden"
+    ]
+   ],
+   "do": [
+    {
+     "add": [
+      "?a",
+      "nutzen"
+     ],
+     "by": [
+      "if",
+      [
+       "get",
+       "recht",
+       "gilt"
+      ],
+      10,
+      -40
+     ]
+    }
+   ],
+   "visible": [
+    "all"
+   ]
+  }
+ ],
+ "variants": {
+  "gilt": {
+   "set": {
+    "recht.gilt": true
+   }
+  },
+  "bedingt": {
+   "note": "R0-Umweg: bedingte Bindung als Handlung, die eine Weltregel nach der Bekanntgabe ausführt",
+   "rules_add": [
+    {
+     "id": "bedingt_binden",
+     "by": "?a",
+     "match": [
+      [
+       "is",
+       "?a",
+       "person"
+      ]
+     ],
+     "when": [
+      "and",
+      [
+       "not",
+       [
+        "get",
+        "vertrag",
+        "gebunden"
+       ]
+      ],
+      [
+       "not",
+       [
+        "get",
+        "vertrag",
+        "bedingt"
+       ]
+      ]
+     ],
+     "do": [
+      {
+       "set": [
+        "vertrag",
+        "bedingt"
+       ],
+       "to": true
+      }
+     ]
+    },
+    {
+     "id": "bedingung_erfuellt",
+     "when": [
+      "and",
+      [
+       "get",
+       "vertrag",
+       "bedingt"
+      ],
+      [
+       "==",
+       [
+        "pub",
+        "recht",
+        "gilt"
+       ],
+       true
+      ],
+      [
+       "not",
+       [
+        "get",
+        "vertrag",
+        "gebunden"
+       ]
+      ]
+     ],
+     "do": [
+      {
+       "set": [
+        "vertrag",
+        "gebunden"
+       ],
+       "to": true
+      }
+     ],
+     "visible": [
+      "all"
+     ]
+    }
+   ]
+  }
+ }
+}

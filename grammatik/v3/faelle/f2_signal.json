@@ -1,0 +1,238 @@
+{
+ "id": "f2_signal",
+ "frage": "Schließt eine Beobachterin aus einer Handlung auf die Überzeugung der Handelnden?",
+ "ticks": 2,
+ "options": {
+  "depth": 0,
+  "stop_when_quiet": false
+ },
+ "entities": {
+  "b": {
+   "type": "person",
+   "attrs": {
+    "nutzen": 0
+   }
+  },
+  "c": {
+   "type": "person"
+  },
+  "sache": {
+   "type": "sache",
+   "attrs": {
+    "x": true
+   }
+  },
+  "markt": {
+   "type": "sache",
+   "attrs": {
+    "massnahme": false
+   }
+  }
+ },
+ "relations": [
+  [
+   "trust",
+   "c",
+   "b",
+   0.8
+  ],
+  [
+   "zustaendig",
+   "b",
+   "markt",
+   true
+  ]
+ ],
+ "common": [
+  "markt.massnahme",
+  "zustaendig(*)"
+ ],
+ "priors": {
+  "sache.x": [
+   [
+    true,
+    0.4
+   ],
+   [
+    false,
+    0.6
+   ]
+  ]
+ },
+ "beliefs": {
+  "b": {
+   "sache.x": [
+    [
+     true,
+     0.1
+    ],
+    [
+     false,
+     0.9
+    ]
+   ]
+  }
+ },
+ "actors": {
+  "b": {
+   "interests": {
+    "b.nutzen": 1
+   }
+  },
+  "c": {
+   "interests": {}
+  }
+ },
+ "order": [
+  "b",
+  "c"
+ ],
+ "rules": [
+  {
+   "id": "massnahme",
+   "by": "?a",
+   "match": [
+    [
+     "is",
+     "?a",
+     "person"
+    ],
+    [
+     "rel",
+     "zustaendig",
+     "?a",
+     "markt"
+    ]
+   ],
+   "when": [
+    "and",
+    [
+     "not",
+     [
+      "get",
+      "markt",
+      "massnahme"
+     ]
+    ]
+   ],
+   "do": [
+    {
+     "set": [
+      "markt",
+      "massnahme"
+     ],
+     "to": true
+    },
+    {
+     "add": [
+      "?a",
+      "nutzen"
+     ],
+     "by": [
+      "if",
+      [
+       "get",
+       "sache",
+       "x"
+      ],
+      -2,
+      1
+     ]
+    }
+   ],
+   "visible": [
+    "all"
+   ]
+  }
+ ],
+ "variants": {
+  "uninformativ": {
+   "note": "Kontrollfall: die Handlung lohnt unabhängig von x",
+   "rules_off": [
+    "massnahme"
+   ],
+   "rules_add": [
+    {
+     "id": "massnahme",
+     "by": "?a",
+     "match": [
+      [
+       "is",
+       "?a",
+       "person"
+      ],
+      [
+       "rel",
+       "zustaendig",
+       "?a",
+       "markt"
+      ]
+     ],
+     "when": [
+      "and",
+      [
+       "not",
+       [
+        "get",
+        "markt",
+        "massnahme"
+       ]
+      ]
+     ],
+     "do": [
+      {
+       "set": [
+        "markt",
+        "massnahme"
+       ],
+       "to": true
+      },
+      {
+       "add": [
+        "?a",
+        "nutzen"
+       ],
+       "by": 1
+      }
+     ],
+     "visible": [
+      "all"
+     ]
+    }
+   ]
+  },
+  "offenlegung": {
+   "note": "R0-Umweg: Weltregel teilt den Beobachtern mit, was die Handelnde glaubt",
+   "rules_add": [
+    {
+     "id": "offenlegung",
+     "when": [
+      "get",
+      "markt",
+      "massnahme"
+     ],
+     "do": [
+      {
+       "tell": [
+        "sache",
+        "x"
+       ],
+       "to": "c",
+       "value": [
+        "<",
+        [
+         "bel",
+         "b",
+         "sache",
+         "x"
+        ],
+        0.5
+       ]
+      }
+     ],
+     "credibility": 0.8
+    }
+   ]
+  }
+ }
+}

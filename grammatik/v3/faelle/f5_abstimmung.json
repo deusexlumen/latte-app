@@ -1,0 +1,212 @@
+{
+ "ticks": 1,
+ "options": {
+  "depth": 0,
+  "stop_when_quiet": false
+ },
+ "order": [
+  "mdb1",
+  "mdb2",
+  "mdb3",
+  "mdb4",
+  "mdb5"
+ ],
+ "entities": {
+  "gesetz": {
+   "type": "sache",
+   "attrs": {
+    "angenommen": false
+   }
+  },
+  "mdb1": {
+   "type": "person",
+   "attrs": {
+    "ja": false,
+    "abgestimmt": false
+   }
+  },
+  "mdb2": {
+   "type": "person",
+   "attrs": {
+    "ja": false,
+    "abgestimmt": false
+   }
+  },
+  "mdb3": {
+   "type": "person",
+   "attrs": {
+    "ja": false,
+    "abgestimmt": false
+   }
+  },
+  "mdb4": {
+   "type": "person",
+   "attrs": {
+    "ja": false,
+    "abgestimmt": false
+   }
+  },
+  "mdb5": {
+   "type": "person",
+   "attrs": {
+    "ja": false,
+    "abgestimmt": false
+   }
+  }
+ },
+ "common": [
+  "gesetz.angenommen",
+  "*.ja",
+  "*.abgestimmt"
+ ],
+ "actors": {
+  "mdb1": {
+   "interests": {
+    "gesetz.angenommen": 5,
+    "mdb1.ja": -1
+   }
+  },
+  "mdb2": {
+   "interests": {
+    "gesetz.angenommen": 5,
+    "mdb2.ja": -1
+   }
+  },
+  "mdb3": {
+   "interests": {
+    "gesetz.angenommen": 5,
+    "mdb3.ja": -1
+   }
+  },
+  "mdb4": {
+   "interests": {
+    "gesetz.angenommen": 5,
+    "mdb4.ja": -1
+   }
+  },
+  "mdb5": {
+   "interests": {
+    "gesetz.angenommen": 5,
+    "mdb5.ja": -1
+   }
+  }
+ },
+ "rules": [
+  {
+   "id": "ja",
+   "by": "?a",
+   "match": [
+    [
+     "is",
+     "?a",
+     "person"
+    ]
+   ],
+   "when": [
+    "not",
+    [
+     "get",
+     "?a",
+     "abgestimmt"
+    ]
+   ],
+   "do": [
+    {
+     "set": [
+      "?a",
+      "ja"
+     ],
+     "to": true
+    },
+    {
+     "set": [
+      "?a",
+      "abgestimmt"
+     ],
+     "to": true
+    }
+   ],
+   "visible": [
+    "all"
+   ]
+  },
+  {
+   "id": "mehrheit",
+   "when": [
+    ">=",
+    [
+     "count",
+     [
+      [
+       "is",
+       "?x",
+       "person"
+      ]
+     ],
+     [
+      "get",
+      "?x",
+      "ja"
+     ]
+    ],
+    3
+   ],
+   "do": [
+    {
+     "set": [
+      "gesetz",
+      "angenommen"
+     ],
+     "to": true
+    }
+   ],
+   "visible": [
+    "all"
+   ]
+  }
+ ],
+ "id": "f5_abstimmung",
+ "mechanismus": "Abstimmung: alle wollen das Gesetz, die eigene Ja-Stimme kostet (Wiederwahl)",
+ "frage": "Entstehen Ja-Stimmen und Mehrheiten aus Vorausschau, aus Positionswert oder gar nicht?",
+ "variants": {
+  "tiefe2": {
+   "options": {
+    "depth": 2
+   }
+  },
+  "tiefe3": {
+   "options": {
+    "depth": 3
+   }
+  },
+  "tiefe4": {
+   "options": {
+    "depth": 4
+   }
+  },
+  "positionen": {
+   "note": "Parameterweg: zwei Personen ziehen aus der eigenen Ja-Stimme Nutzen (+1 statt -1)",
+   "interests": {
+    "mdb1": {
+     "mdb1.ja": 1
+    },
+    "mdb2": {
+     "mdb2.ja": 1
+    }
+   }
+  },
+  "positionen_tiefe1": {
+   "options": {
+    "depth": 1
+   },
+   "interests": {
+    "mdb1": {
+     "mdb1.ja": 1
+    },
+    "mdb2": {
+     "mdb2.ja": 1
+    }
+   }
+  }
+ }
+}

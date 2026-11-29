@@ -1,0 +1,257 @@
+{
+ "id": "f6_befugnis",
+ "frage": "Lässt sich eine durch Beschluss geschaffene, gestufte und widerrufbare Befugnis ohne neue Regel zur Laufzeit darstellen?",
+ "ticks": 5,
+ "options": {
+  "depth": 0,
+  "stop_when_quiet": false
+ },
+ "order": [
+  "parlament",
+  "ausfuehrung"
+ ],
+ "entities": {
+  "parlament": {
+   "type": "person"
+  },
+  "ausfuehrung": {
+   "type": "person",
+   "attrs": {
+    "bestand": 0
+   }
+  },
+  "gesetz": {
+   "type": "sache",
+   "attrs": {
+    "grenze": 0,
+    "beschlossen": false,
+    "missbilligt": false
+   }
+  }
+ },
+ "common": [
+  "gesetz.grenze",
+  "gesetz.beschlossen",
+  "gesetz.missbilligt",
+  "ausfuehrung.bestand",
+  "befugt(*)",
+  "gesetzgeber(*)"
+ ],
+ "actors": {
+  "parlament": {
+   "interests": {
+    "gesetz.beschlossen": 1,
+    "gesetz.missbilligt": 1
+   }
+  },
+  "ausfuehrung": {
+   "interests": {
+    "ausfuehrung.bestand": 1
+   }
+  }
+ },
+ "rules": [
+  {
+   "id": "beschliessen",
+   "by": "?a",
+   "match": [
+    [
+     "is",
+     "?a",
+     "person"
+    ],
+    [
+     "rel",
+     "gesetzgeber",
+     "?a",
+     "gesetz"
+    ]
+   ],
+   "when": [
+    "and",
+    [
+     "not",
+     [
+      "get",
+      "gesetz",
+      "beschlossen"
+     ]
+    ]
+   ],
+   "do": [
+    {
+     "set": [
+      "gesetz",
+      "beschlossen"
+     ],
+     "to": true
+    },
+    {
+     "set": [
+      "gesetz",
+      "grenze"
+     ],
+     "to": 2
+    },
+    {
+     "link": [
+      "befugt",
+      "ausfuehrung",
+      "gesetz"
+     ]
+    }
+   ],
+   "visible": [
+    "all"
+   ]
+  },
+  {
+   "id": "stufe",
+   "every": "tick",
+   "when": [
+    "and",
+    [
+     "get",
+     "gesetz",
+     "beschlossen"
+    ],
+    [
+     "not",
+     [
+      "get",
+      "gesetz",
+      "missbilligt"
+     ]
+    ],
+    [
+     "==",
+     [
+      "tick"
+     ],
+     2
+    ]
+   ],
+   "do": [
+    {
+     "set": [
+      "gesetz",
+      "grenze"
+     ],
+     "to": 4
+    }
+   ],
+   "visible": [
+    "all"
+   ]
+  },
+  {
+   "id": "missbilligen",
+   "by": "?a",
+   "match": [
+    [
+     "is",
+     "?a",
+     "person"
+    ],
+    [
+     "rel",
+     "gesetzgeber",
+     "?a",
+     "gesetz"
+    ]
+   ],
+   "when": [
+    "and",
+    [
+     "get",
+     "gesetz",
+     "beschlossen"
+    ],
+    [
+     "not",
+     [
+      "get",
+      "gesetz",
+      "missbilligt"
+     ]
+    ],
+    [
+     ">=",
+     [
+      "tick"
+     ],
+     3
+    ]
+   ],
+   "do": [
+    {
+     "set": [
+      "gesetz",
+      "missbilligt"
+     ],
+     "to": true
+    },
+    {
+     "unlink": [
+      "befugt",
+      "ausfuehrung",
+      "gesetz"
+     ]
+    }
+   ],
+   "visible": [
+    "all"
+   ]
+  },
+  {
+   "id": "kaufen",
+   "by": "?a",
+   "match": [
+    [
+     "is",
+     "?a",
+     "person"
+    ],
+    [
+     "rel",
+     "befugt",
+     "?a",
+     "gesetz"
+    ]
+   ],
+   "when": [
+    "<",
+    [
+     "get",
+     "?a",
+     "bestand"
+    ],
+    [
+     "get",
+     "gesetz",
+     "grenze"
+    ]
+   ],
+   "do": [
+    {
+     "add": [
+      "?a",
+      "bestand"
+     ],
+     "by": 1
+    }
+   ],
+   "visible": [
+    "all"
+   ]
+  }
+ ],
+ "relations": [
+  [
+   "gesetzgeber",
+   "parlament",
+   "gesetz",
+   true
+  ]
+ ]
+}

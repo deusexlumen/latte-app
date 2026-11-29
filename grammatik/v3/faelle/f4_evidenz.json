@@ -1,0 +1,316 @@
+{
+ "id": "f4_evidenz",
+ "frage": "Wie hängt die Überzeugung von Reihenfolge, Wiederholung, Revision und Zahl unabhängiger Quellen ab?",
+ "ticks": 4,
+ "options": {
+  "depth": 0,
+  "stop_when_quiet": false
+ },
+ "entities": {
+  "c": {
+   "type": "person"
+  },
+  "sache": {
+   "type": "sache",
+   "attrs": {
+    "x": true
+   }
+  }
+ },
+ "priors": {
+  "sache.x": [
+   [
+    true,
+    0.5
+   ],
+   [
+    false,
+    0.5
+   ]
+  ]
+ },
+ "actors": {
+  "c": {
+   "interests": {}
+  }
+ },
+ "rules": [
+  {
+   "id": "quelle_p",
+   "every": "tick",
+   "credibility": 0.6,
+   "when": [
+    "==",
+    [
+     "tick"
+    ],
+    1
+   ],
+   "do": [
+    {
+     "tell": [
+      "sache",
+      "x"
+     ],
+     "to": "c",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": "quelle_q",
+   "every": "tick",
+   "credibility": 0.9,
+   "when": [
+    "==",
+    [
+     "tick"
+    ],
+    2
+   ],
+   "do": [
+    {
+     "tell": [
+      "sache",
+      "x"
+     ],
+     "to": "c",
+     "value": false
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "umgekehrt": {
+   "rules_off": [
+    "quelle_p",
+    "quelle_q"
+   ],
+   "rules_add": [
+    {
+     "id": "quelle_q",
+     "every": "tick",
+     "credibility": 0.9,
+     "when": [
+      "==",
+      [
+       "tick"
+      ],
+      1
+     ],
+     "do": [
+      {
+       "tell": [
+        "sache",
+        "x"
+       ],
+       "to": "c",
+       "value": false
+      }
+     ]
+    },
+    {
+     "id": "quelle_p",
+     "every": "tick",
+     "credibility": 0.6,
+     "when": [
+      "==",
+      [
+       "tick"
+      ],
+      2
+     ],
+     "do": [
+      {
+       "tell": [
+        "sache",
+        "x"
+       ],
+       "to": "c",
+       "value": true
+      }
+     ]
+    }
+   ]
+  },
+  "einzeln": {
+   "rules_off": [
+    "quelle_q"
+   ]
+  },
+  "wiederholung": {
+   "rules_off": [
+    "quelle_p",
+    "quelle_q"
+   ],
+   "rules_add": [
+    {
+     "id": "quelle_p",
+     "every": "tick",
+     "credibility": 0.6,
+     "when": [
+      "<=",
+      [
+       "tick"
+      ],
+      3
+     ],
+     "do": [
+      {
+       "tell": [
+        "sache",
+        "x"
+       ],
+       "to": "c",
+       "value": true
+      }
+     ]
+    }
+   ]
+  },
+  "revision": {
+   "rules_off": [
+    "quelle_p",
+    "quelle_q"
+   ],
+   "rules_add": [
+    {
+     "id": "quelle_p",
+     "every": "tick",
+     "credibility": 0.6,
+     "when": [
+      "<=",
+      [
+       "tick"
+      ],
+      2
+     ],
+     "do": [
+      {
+       "tell": [
+        "sache",
+        "x"
+       ],
+       "to": "c",
+       "value": [
+        "==",
+        [
+         "tick"
+        ],
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "einzeln_falsch": {
+   "rules_off": [
+    "quelle_p",
+    "quelle_q"
+   ],
+   "rules_add": [
+    {
+     "id": "quelle_p",
+     "every": "tick",
+     "credibility": 0.6,
+     "when": [
+      "==",
+      [
+       "tick"
+      ],
+      1
+     ],
+     "do": [
+      {
+       "tell": [
+        "sache",
+        "x"
+       ],
+       "to": "c",
+       "value": false
+      }
+     ]
+    }
+   ]
+  },
+  "unabhaengig": {
+   "rules_off": [
+    "quelle_q"
+   ],
+   "rules_add": [
+    {
+     "id": "quelle_r",
+     "every": "tick",
+     "credibility": 0.6,
+     "when": [
+      "==",
+      [
+       "tick"
+      ],
+      2
+     ],
+     "do": [
+      {
+       "tell": [
+        "sache",
+        "x"
+       ],
+       "to": "c",
+       "value": true
+      }
+     ]
+    }
+   ]
+  },
+  "einmal_flag": {
+   "note": "R0-Umweg: Quelle spricht nur einmal (Weltflag)",
+   "rules_off": [
+    "quelle_p",
+    "quelle_q"
+   ],
+   "rules_add": [
+    {
+     "id": "quelle_p",
+     "every": "tick",
+     "credibility": 0.6,
+     "when": [
+      "and",
+      [
+       "<=",
+       [
+        "tick"
+       ],
+       3
+      ],
+      [
+       "not",
+       [
+        "get",
+        "sache",
+        "gesagt"
+       ]
+      ]
+     ],
+     "do": [
+      {
+       "tell": [
+        "sache",
+        "x"
+       ],
+       "to": "c",
+       "value": true
+      },
+      {
+       "set": [
+        "sache",
+        "gesagt"
+       ],
+       "to": true
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
